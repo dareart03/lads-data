@@ -23,8 +23,9 @@ ask for exactly the size we want; the download is converted to WebP locally
 original file.
 
 Existing files are skipped unless --refresh is given. Missing card art and
-missing item icons are fatal (the app cannot live without them); a missing
-event banner is not - those events simply publish with an empty "image" field.
+missing event banners are not fatal: cards publish with null iconArt /
+portraitArt and events with an empty "image" field until the wiki has the
+file. Missing item icons are fatal (the app cannot live without them).
 
 Input : data/generated/memories.json, data/generated/events.json,
         data/static/icons.json
@@ -207,7 +208,7 @@ def main():
                                   f"using {fallback}")
                     if info is None:
                         line = f"{base}: {title} not on the wiki"
-                        (soft if kind == "event" else fatal).append(line)
+                        soft.append(line)
                         continue
                     url, _mime = info
                     try:
@@ -217,21 +218,20 @@ def main():
                                   out_dir / f"{base}{out_suffix}", quality)
                         done += 1
                     except Exception as error:  # network or PIL failure
-                        (soft if kind == "event" else fatal).append(
-                            f"{base}: {error}")
+                        soft.append(f"{base}: {error}")
                 print(f"  {kind}: {min(offset + BATCH, len(items))}/{len(items)}")
 
     print(f"\nDownloaded {done}, skipped {skipped} existing, "
-          f"{len(fatal)} fatal problem(s), {len(soft)} without event banner")
+          f"{len(fatal)} fatal problem(s), {len(soft)} unavailable image(s)")
     if soft:
-        print(f"{len(soft)} event banner(s) not on the wiki "
-              f"(those events publish with an empty 'image'):")
+        print(f"{len(soft)} image(s) not available on the wiki "
+              f"(cards publish null art, events publish with an empty 'image'):")
         for line in soft[:20]:
             print("  -", line)
         if len(soft) > 20:
             print(f"  ... and {len(soft) - 20} more")
     if fatal:
-        print("Missing or failed card art / item icons:")
+        print("Missing or failed item icons:")
         for line in fatal[:30]:
             print("  -", line)
         if len(fatal) > 30:

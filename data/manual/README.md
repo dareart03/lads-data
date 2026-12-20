@@ -13,10 +13,13 @@
     { "Caleb: His Gravity": { "stellactrumType": "Amber" } }
 
 ## memories_additions.json
-Карты, которых на вики ещё нет. Обязателен только `featuredCharacter`,
-остальное можно дописать позже. Базовые статы — в `data/static/memory_stats.json`.
+Карты, которых на вики ещё нет. Обязательны `rarity`, `stellactrumType`
+и `slotType` (название — ключ записи). Остальные поля можно не указывать:
+в API они будут `null`, пока данные не появятся на вики или в этом файле.
+Базовые статы — в `data/static/memory_stats.json`.
 
-    { "Xavier: New Card": { "featuredCharacter": "Xavier", "rarity": "5" } }
+    { "Xavier: New Card": { "rarity": "5", "stellactrumType": "Ruby",
+      "slotType": "Lunar" } }
 
 Когда вики догонит, merge-отчёт попросит удалить запись.
 

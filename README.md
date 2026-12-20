@@ -34,7 +34,7 @@ python tools/update_achievements.py       # 5. data/generated/achievements.json
 python tools/merge.py                     # 6. ручные файлы + характеристики → финальные файлы
 python tools/validate.py                  #    проверка dist/data по схемам
 python tools/update_images.py             # 7. images/cards + portraits + баннеры событий + icons (WebP)
-python tools/pack_images.py               # 8. images.zip + манифесты (падает при отсутствии арта карт)
+python tools/pack_images.py               # 8. images.zip + манифесты (нет арта — null в memories.json)
 ```
 
 `tools/dist/` в репозиторий не коммитится; workflow публикации в GitHub
@@ -55,8 +55,13 @@ Actions собирает его с нуля и раздаёт как data API п
   `data.memories|banners|achievements|events|rotations|upgradeCosts|icons`
   (файл и число записей) и `images` (zip, мета-файл, число файлов, папки).
 - `data/memories.json` — массив записей Memory (см. `schemas/memory.schema.json`).
+  Обязательны только `name`, `rarity`, `stellactrumType` и `slotType`;
+  остальные поля (`featuredCharacter`, `icon`, `iconArt`, `portraitArt`,
+  `talent`, `releaseDate`, `timeReference`, статы, `sources`, `names` и др.)
+  могут быть `null`, пока данных нет на вики. Их можно дополнить через
+  `data/manual/` или они заполнятся, когда вики обновится.
   `iconArt` и `portraitArt` — имена файлов в `images.zip` (папки `cards/`
-  и `portraits/`).
+  и `portraits/`), `null` — если картинки на вики ещё нет.
 - `data/banners.json`, `data/achievements.json` — то же самое, см.
   `schemas/banner.schema.json` и `schemas/achievement.schema.json`.
 - `data/events.json` — всё из таблицы Events, что не виш-пул (логины,

@@ -31,11 +31,17 @@ MANUAL = REPO_ROOT / "data" / "manual"
 DIST = REPO_ROOT / "tools" / "dist" / "data"
 
 STAT_FIELDS = ["baseHp", "baseAtk", "baseDef", "baseCritRate", "baseCritDamage"]
-# Fields the Android app cannot live without (always present, "" if unknown).
-REQUIRED_TEXT = ["page", "name", "featuredCharacter", "stellactrumType", "rarity",
-                 "slotType", "talent", "releaseDate"] + STAT_FIELDS
-# An addition must at least say who the card belongs to.
-ADDITION_REQUIRED = ["featuredCharacter"]
+NULLABLE_TEXT = ["featuredCharacter", "icon", "talent", "releaseDate",
+                 "timeReference", "memoryPair", "description"]
+# The app cannot live without these four; everything else is nullable.
+REQUIRED_FIELDS = ["name", "rarity", "stellactrumType", "slotType"]
+# An addition must at least identify the card's rarity, stellactrum and slot
+# (the key is the name).
+ADDITION_REQUIRED = ["rarity", "stellactrumType", "slotType"]
+
+
+def none_if_empty(value):
+    return None if value in ("", None) else value
 
 
 def manual(name):
@@ -59,12 +65,16 @@ def report_section(title, lines):
 
 # ---------------------------------------------------------------- memories
 def new_memory(name, fields):
-    entry = {"page": name, "name": name, "icon": "", "timeReference": "",
-             "sources": [], "sourcePages": []}
-    for field in REQUIRED_TEXT:
-        entry.setdefault(field, "")
+    entry = {"page": name, "name": name, "featuredCharacter": None, "icon": None,
+             "rarity": None, "stellactrumType": None, "slotType": None,
+             "talent": None, "releaseDate": None, "timeReference": None,
+             "sources": None, "sourcePages": None, "names": None,
+             "memoryPair": None, "description": None,
+             "iconArt": None, "portraitArt": None}
+    for field in STAT_FIELDS:
+        entry[field] = None
     entry.update(fields)
-    entry["page"] = fields.get("page", name)
+    entry["page"] = fields.get("page") or name
     entry["name"] = name
     return entry
 
@@ -94,10 +104,10 @@ def merge_memories(report):
     stats.update(load_json(STATIC / "memory_stats.json", default={}))
     for name, entry in by_name.items():
         for field in STAT_FIELDS:
-            entry.setdefault(field, "")
+            entry[field] = None
         if name in stats:
             for field in STAT_FIELDS:
-                entry[field] = stats[name].get(field, "")
+                entry[field] = none_if_empty(stats[name].get(field))
         else:
             report["no_stats"].append(name)
     for name in stats:
@@ -120,19 +130,37 @@ def merge_memories(report):
             else:
                 entry[field] = value
 
-    # 4) the app needs every required field to be a string
+    # 4) normalise the published record: only name, rarity, stellactrumType
+    # and slotType must have values; every missing optional field is null so
+    # clients can tell "not known yet" from a real value. Manual data can add
+    # the value later, or a later wiki update fills it in.
     for entry in by_name.values():
-        for field in REQUIRED_TEXT:
-            if not isinstance(entry.get(field), str):
-                entry[field] = ""
+        entry["page"] = entry.get("page") or entry.get("name")
+        for field in NULLABLE_TEXT:
+            entry[field] = none_if_empty(entry.get(field))
+        for field in STAT_FIELDS:
+            entry[field] = none_if_empty(entry.get(field))
+        for field in REQUIRED_FIELDS:
+            entry[field] = none_if_empty(entry.get(field))
+        entry["sources"] = entry.get("sources") or None
+        entry["sourcePages"] = entry.get("sourcePages") or None
+        entry["names"] = entry.get("names") or None
 
-    # 5) the app looks its images up by these file names; update_images.py
-    # downloads exactly these files and pack_images.py ships them in images.zip
-    for entry in by_name.values():
+        # The wiki page and the card name coincide, and the name always has
+        # the "Character: Title" form, so both can be restored from it.
+        if not entry["page"]:
+            entry["page"] = entry["name"]
+        if not entry["featuredCharacter"] and isinstance(entry["name"], str):
+            character, sep, title = entry["name"].partition(": ")
+            if sep and character.strip() and title.strip():
+                entry["featuredCharacter"] = character.strip()
+
+        # 5) the app looks its images up by these file names; update_images.py
+        # downloads exactly these files and pack_images.py ships them in
+        # images.zip. pack_images.py nulls them out when no file exists.
         base = (entry.get("icon") or "").replace(" ", "_")
-        if base:
-            entry["iconArt"] = f"{base}_icon.webp"
-            entry["portraitArt"] = f"{base}_portrait.webp"
+        entry["iconArt"] = f"{base}_icon.webp" if base else None
+        entry["portraitArt"] = f"{base}_portrait.webp" if base else None
     return sorted(by_name.values(), key=sort_key, reverse=True)
 
 

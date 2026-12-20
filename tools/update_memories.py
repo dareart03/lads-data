@@ -79,34 +79,35 @@ def map_row(row):
 
 
 def check(entry, characters):
-    """Return a list of human-readable problems for one entry."""
+    """Return a list of human-readable problems for one entry.
+
+    Only name, rarity, stellactrumType and slotType are mandatory. Everything
+    else may be missing (it is published as null until the wiki has it), so
+    absent optional values are not reported.
+    """
     problems = []
     if not entry["name"]:
         problems.append("empty name")
-    if len(characters) != 1:
-        problems.append(f"expected 1 character, got {characters}")
-    if not entry["icon"]:
-        problems.append("no icon")
+    if len(characters) > 1:
+        problems.append(f"expected at most 1 character, got {characters}")
     if entry["rarity"] not in RARITIES:
         problems.append(f"unexpected rarity '{entry['rarity']}'")
     if entry["stellactrumType"] not in STELLACTRUM:
         problems.append(f"unexpected stellactrum '{entry['stellactrumType']}'")
     if entry["slotType"] not in POSITIONS:
         problems.append(f"unexpected position '{entry['slotType']}'")
-    if entry["talent"] not in BUFFS:
+    if entry["talent"] and entry["talent"] not in BUFFS:
         problems.append(f"unexpected buff '{entry['talent']}'")
-    if not entry["releaseDate"]:
-        problems.append("no release date")
     return problems
 
 
 def sort_key(entry):
     # newest first, then higher rarity, then character and name
     return (
-        entry["releaseDate"] or "",
-        entry["rarity"],
-        entry["featuredCharacter"],
-        entry["name"],
+        entry.get("releaseDate") or "",
+        entry.get("rarity") or "",
+        entry.get("featuredCharacter") or "",
+        entry.get("name") or "",
     )
 
 

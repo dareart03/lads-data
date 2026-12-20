@@ -14,14 +14,14 @@ and builds, in tools/dist/:
                       published data or images actually change; generatedAt
                       alone moves on every run
 
-Every memory in dist/data/memories.json must have its iconArt in the pack
-(under cards/) and its portraitArt under portraits/; every icon key in
-dist/data/icons.json must have its file under icons/. The script exits with
-an error when a referenced file is missing, so a broken pack is never
-published silently. Events reference their banner through the "image"
-field, which is filled here: the file name when the pack has the banner,
-"" when the wiki has none. Files on disk that no record uses (e.g. after
-a wiki rename) are kept in the pack and only reported.
+Every memory in dist/data/memories.json gets its iconArt/portraitArt set
+here: the file name when the pack has the file, null when the wiki has no
+such image yet. Every icon key in dist/data/icons.json must have its file
+under icons/; the script exits with an error when an item icon is missing.
+Events reference their banner through the "image" field, which is filled
+here: the file name when the pack has the banner, "" when the wiki has
+none. Files on disk that no record uses (e.g. after a wiki rename) are
+kept in the pack and only reported.
 
 Usage (from the repo root, after merge.py and update_images.py):
     python tools/pack_images.py
@@ -65,21 +65,32 @@ def collect_files():
     return found
 
 
-def missing_art(found):
-    """memories.json references with no file on disk. Fatal: shipping the
-    pack would leave the app with broken images."""
-    problems = []
-    for memory in load_json(DATA_DIR / "memories.json", default=[]):
-        name = memory.get("name", "?")
+def fill_memory_art(found):
+    """Set iconArt/portraitArt of every memory in dist: the file name when
+    the pack has the file, null when the wiki has no such image (yet).
+    update_images.py runs before this, so disk state is the source of truth."""
+    memories_file = DATA_DIR / "memories.json"
+    memories = load_json(memories_file, default=[])
+    without_icon = without_portrait = 0
+    for memory in memories:
         icon = memory.get("iconArt")
+        if not icon or icon not in found["cards"]:
+            memory["iconArt"] = None
+            without_icon += 1
         portrait = memory.get("portraitArt")
-        if not icon or not portrait:
-            problems.append(f"{name}: no iconArt/portraitArt in memories.json")
-            continue
-        if icon not in found["cards"]:
-            problems.append(f"{name}: {icon} not in images/cards/")
-        if portrait not in found["portraits"]:
-            problems.append(f"{name}: {portrait} not in images/portraits/")
+        if not portrait or portrait not in found["portraits"]:
+            memory["portraitArt"] = None
+            without_portrait += 1
+    save_json(memories_file, memories)
+    print(f"memories: {len(memories) - without_icon} of {len(memories)} "
+          f"have an icon, {len(memories) - without_portrait} have a portrait")
+
+
+def missing_art(found):
+    """Item icons referenced by icons.json with no file on disk. Fatal:
+    shipping the pack would leave the app with broken UI icons. Missing
+    card art is not an error: fill_memory_art nulls it out."""
+    problems = []
     icons = load_json(DATA_DIR / "icons.json", default=None)
     if icons:
         for key in icons:
@@ -170,6 +181,7 @@ def main():
     now = datetime.now(timezone.utc)
     found = collect_files()
     fill_event_images(found)
+    fill_memory_art(found)
 
     missing = missing_art(found)
     if missing:
