@@ -2833,5 +2833,40 @@
     "baseDef": "27",
     "baseCritRate": "1",
     "baseCritDamage": "0"
+  }, 
+  "Xavier: Blossoms Rejoice": {
+  "baseHp": "2400",
+  "baseAtk": "120",
+  "baseDef": "66",
+  "baseCritRate": "2.6",
+  "baseCritDamage": "0"
+  },
+  "Zayne: Plighted Strings": {
+  "baseHp": "2400",
+  "baseAtk": "132",
+  "baseDef": "60",
+  "baseCritRate": "2.6",
+  "baseCritDamage": "0" 
+  },
+  "Rafayel: Destinies Inscribed": {
+  "baseHp": "2400",
+  "baseAtk": "132",
+  "baseDef": "60",
+  "baseCritRate": "2.6",
+  "baseCritDamage": "0" 
+  },
+  "Sylus: Jadebound Troth": {
+  "baseHp": "2400",
+  "baseAtk": "132",
+  "baseDef": "60",
+  "baseCritRate": "2.6",
+  "baseCritDamage": "0" 
+  },
+  "Caleb: Windborne Wishes": {
+  "baseHp": "2640",
+  "baseAtk": "120",
+  "baseDef": "60",
+  "baseCritRate": "2.6",
+  "baseCritDamage": "0" 
   }
 }

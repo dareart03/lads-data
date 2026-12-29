@@ -1,1 +1,52 @@
-{}
+{
+  "Xavier: Blossoms Rejoice": {
+    "rarity": "5",
+    "stellactrumType": "Ruby",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2026-12-29 05:00:00",
+    "timeReference": "Server Time",
+    "sources": ["Limited Wish Pool"],
+    "sourcePages": ["To Silvered Years"]
+  },
+  "Zayne: Plighted Strings": {
+    "rarity": "5",
+    "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2026-12-29 05:00:00",
+    "timeReference": "Server Time",
+    "sources": ["Limited Wish Pool"],
+    "sourcePages": ["To Silvered Years"]
+  },
+  "Rafayel: Destinies Inscribed": {
+    "rarity": "5",
+    "stellactrumType": "Amber",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2026-12-29 05:00:00",
+    "timeReference": "Server Time",
+    "sources": ["Limited Wish Pool"],
+    "sourcePages": ["To Silvered Years"]
+  },
+  "Sylus: Jadebound Troth": {
+    "rarity": "5",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2026-12-29 05:00:00",
+    "timeReference": "Server Time",
+    "sources": ["Limited Wish Pool"],
+    "sourcePages": ["To Silvered Years"]
+  },
+  "Caleb: Windborne Wishes": {
+    "rarity": "5",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2026-12-29 05:00:00",
+    "timeReference": "Server Time",
+    "sources": ["Limited Wish Pool"],
+    "sourcePages": ["To Silvered Years"]
+  }
+}

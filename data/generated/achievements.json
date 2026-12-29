@@ -2675,6 +2675,30 @@
     "timeReference": "Server Time"
   },
   {
+    "id": "e850cb0a",
+    "title": "Trial of Gravity VI",
+    "description": "Complete Directional Orbit: Gravity - Stage 180.",
+    "category": "Training",
+    "hidden": false,
+    "characters": [
+      "Caleb"
+    ],
+    "rewards": [
+      {
+        "name": "Medal",
+        "amount": 1,
+        "rarity": "SR"
+      },
+      {
+        "name": "Diamond",
+        "amount": 50,
+        "rarity": "SSR"
+      }
+    ],
+    "releaseDate": "2026-03-28 05:00:00",
+    "timeReference": "Server Time"
+  },
+  {
     "id": "68a3dfed",
     "title": "Champion of Trials I",
     "description": "Complete Deepspace Trials: Open Orbit Stage 100.",
@@ -6883,6 +6907,231 @@
       }
     ],
     "releaseDate": "2026-07-09 11:00:00",
+    "timeReference": "UTC+8"
+  },
+  {
+    "id": "e74d3a91",
+    "title": "Bead Kaleidoscope: I",
+    "description": "Obtain 50 types of beads in the Home System.",
+    "category": "Home",
+    "hidden": false,
+    "characters": [],
+    "rewards": [
+      {
+        "name": "Medal",
+        "amount": 1,
+        "rarity": "SR"
+      },
+      {
+        "name": "Diamond",
+        "amount": 30,
+        "rarity": "SSR"
+      }
+    ],
+    "releaseDate": "2026-12-29 11:00:00",
+    "timeReference": "UTC+8"
+  },
+  {
+    "id": "9ecf73a9",
+    "title": "Zodiac Constellations",
+    "description": "Observe all 12 zodiac constellations.",
+    "category": "Home",
+    "hidden": false,
+    "characters": [],
+    "rewards": [
+      {
+        "name": "Medal",
+        "amount": 1,
+        "rarity": "SR"
+      },
+      {
+        "name": "Diamond",
+        "amount": 30,
+        "rarity": "SSR"
+      }
+    ],
+    "releaseDate": "2026-12-29 11:00:00",
+    "timeReference": "UTC+8"
+  },
+  {
+    "id": "4d90603b",
+    "title": "Cosmic Observer",
+    "description": "Observe 18 Deepspace constellations.",
+    "category": "Home",
+    "hidden": false,
+    "characters": [],
+    "rewards": [
+      {
+        "name": "Medal",
+        "amount": 1,
+        "rarity": "SR"
+      },
+      {
+        "name": "Diamond",
+        "amount": 30,
+        "rarity": "SSR"
+      }
+    ],
+    "releaseDate": "2026-12-29 11:00:00",
+    "timeReference": "UTC+8"
+  },
+  {
+    "id": "02fc5584",
+    "title": "Know Your Planets",
+    "description": "Observe 16 planets",
+    "category": "Home",
+    "hidden": false,
+    "characters": [],
+    "rewards": [
+      {
+        "name": "Medal",
+        "amount": 1,
+        "rarity": "SR"
+      },
+      {
+        "name": "Diamond",
+        "amount": 30,
+        "rarity": "SSR"
+      }
+    ],
+    "releaseDate": "2026-12-29 11:00:00",
+    "timeReference": "UTC+8"
+  },
+  {
+    "id": "2e2f79e6",
+    "title": "Starweaver",
+    "description": "Observe 16 nebulae.",
+    "category": "Home",
+    "hidden": false,
+    "characters": [],
+    "rewards": [
+      {
+        "name": "Medal",
+        "amount": 1,
+        "rarity": "SR"
+      },
+      {
+        "name": "Diamond",
+        "amount": 30,
+        "rarity": "SSR"
+      }
+    ],
+    "releaseDate": "2026-12-29 11:00:00",
+    "timeReference": "UTC+8"
+  },
+  {
+    "id": "30360cdc",
+    "title": "Beneath the Stars: I",
+    "description": "Stargaze 20 times.",
+    "category": "Home",
+    "hidden": false,
+    "characters": [],
+    "rewards": [
+      {
+        "name": "Medal",
+        "amount": 1,
+        "rarity": "SR"
+      },
+      {
+        "name": "Diamond",
+        "amount": 30,
+        "rarity": "SSR"
+      }
+    ],
+    "releaseDate": "2026-12-29 11:00:00",
+    "timeReference": "UTC+8"
+  },
+  {
+    "id": "f35c25b9",
+    "title": "Starry Nicknames",
+    "description": "Give custom names to 20 celestial objects.",
+    "category": "Home",
+    "hidden": false,
+    "characters": [],
+    "rewards": [
+      {
+        "name": "Medal",
+        "amount": 1,
+        "rarity": "SR"
+      },
+      {
+        "name": "Diamond",
+        "amount": 30,
+        "rarity": "SSR"
+      }
+    ],
+    "releaseDate": "2026-12-29 11:00:00",
+    "timeReference": "UTC+8"
+  },
+  {
+    "id": "c90c6a96",
+    "title": "Astronomy Whiz",
+    "description": "Reach Stargazing Level 10.",
+    "category": "Home",
+    "hidden": false,
+    "characters": [],
+    "rewards": [
+      {
+        "name": "Medal",
+        "amount": 2,
+        "rarity": "SR"
+      },
+      {
+        "name": "Diamond",
+        "amount": 50,
+        "rarity": "SSR"
+      }
+    ],
+    "releaseDate": "2026-12-29 11:00:00",
+    "timeReference": "UTC+8"
+  },
+  {
+    "id": "e4dfca3b",
+    "title": "String of Brilliance",
+    "description": "Craft 20 bracelets in the Home System.",
+    "category": "Home",
+    "hidden": false,
+    "characters": [],
+    "rewards": [
+      {
+        "name": "Medal",
+        "amount": 1,
+        "rarity": "SR"
+      },
+      {
+        "name": "Diamond",
+        "amount": 30,
+        "rarity": "SSR"
+      }
+    ],
+    "releaseDate": "2026-12-29 11:00:00",
+    "timeReference": "UTC+8"
+  },
+  {
+    "id": "917e5a84",
+    "title": "Renovation Complete",
+    "description": "Renovate all rooms in the Garden Villa.",
+    "category": "Home",
+    "hidden": false,
+    "characters": [],
+    "rewards": [
+      {
+        "name": "Medal",
+        "amount": 2,
+        "rarity": "SR"
+      },
+      {
+        "name": "Dream Renovator (Suffix)",
+        "amount": 20,
+        "rarity": "SR"
+      },
+      {
+        "name": "Diamond",
+        "amount": 50,
+        "rarity": "SSR"
+      }
+    ],
+    "releaseDate": "2026-12-29 11:00:00",
     "timeReference": "UTC+8"
   }
 ]

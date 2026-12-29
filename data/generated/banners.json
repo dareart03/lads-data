@@ -1,5 +1,117 @@
 [
   {
+    "page": "Wishes Recalled",
+    "name": "Wishes Recalled",
+    "kind": "special",
+    "wikiType": "Special Wish Pool",
+    "tags": [
+      "Special"
+    ],
+    "startDate": "2027-01-06 05:00:00",
+    "endDate": "2027-01-21 04:59:00",
+    "timeReference": "Server Time",
+    "featuredMemories": []
+  },
+  {
+    "page": "To Silvered Years",
+    "name": "To Silvered Years",
+    "kind": "limited",
+    "wikiType": "Limited Wish Pool",
+    "tags": [
+      "Multi"
+    ],
+    "startDate": "2026-12-29 05:00:00",
+    "endDate": "2027-01-21 04:59:00",
+    "timeReference": "Server Time",
+    "featuredMemories": [
+      "Xavier: Blossoms Rejoice",
+      "Zayne: Plighted Strings",
+      "Rafayel: Destinies Inscribed",
+      "Sylus: Jadebound Troth",
+      "Caleb: Windborne Wishes"
+    ]
+  },
+  {
+    "page": "Ghosts' Final March",
+    "name": "Ghosts' Final March Rerun (2026)",
+    "kind": "rerun",
+    "wikiType": "Limited Wish Pool Rerun",
+    "tags": [
+      "Myth"
+    ],
+    "startDate": "2026-12-18 05:00:00",
+    "endDate": "2026-12-25 04:59:00",
+    "timeReference": "Server Time",
+    "featuredMemories": [
+      "Caleb: Nether Yearning",
+      "Caleb: Nether Parting"
+    ]
+  },
+  {
+    "page": "Heartstring Notes",
+    "name": "Heartstring Notes Rerun (2026)",
+    "kind": "rerun",
+    "wikiType": "Limited Wish Pool Rerun",
+    "tags": [
+      "Solo"
+    ],
+    "startDate": "2026-12-10 05:00:00",
+    "endDate": "2026-12-17 04:59:00",
+    "timeReference": "Server Time",
+    "featuredMemories": [
+      "Zayne: Heartstring Notes"
+    ]
+  },
+  {
+    "page": "Immortal's Lullaby",
+    "name": "Immortal's Lullaby",
+    "kind": "limited",
+    "wikiType": "Limited Wish Pool",
+    "tags": [
+      "Myth"
+    ],
+    "startDate": "2026-12-03 05:00:00",
+    "endDate": "2026-12-17 04:59:00",
+    "timeReference": "Server Time",
+    "featuredMemories": [
+      "Xavier: Everlight Firstcall",
+      "Xavier: Everlight Wilting"
+    ]
+  },
+  {
+    "page": "Yes, Cat Caretaker",
+    "name": "Yes, Cat Caretaker Rerun (2026)",
+    "kind": "rerun",
+    "wikiType": "Limited Wish Pool Rerun",
+    "tags": [
+      "Multi"
+    ],
+    "startDate": "2026-11-25 05:00:00",
+    "endDate": "2026-12-03 04:59:00",
+    "timeReference": "Server Time",
+    "featuredMemories": [
+      "Xavier: Floof Attack",
+      "Zayne: Fluffy Treatment",
+      "Rafayel: Tailwag Moment",
+      "Sylus: Goodcat Code"
+    ]
+  },
+  {
+    "page": "Radiant Brilliance",
+    "name": "Radiant Brilliance Rerun (2026)",
+    "kind": "rerun",
+    "wikiType": "Limited Wish Pool Rerun",
+    "tags": [
+      "Solo"
+    ],
+    "startDate": "2026-11-17 05:00:00",
+    "endDate": "2026-11-24 04:59:00",
+    "timeReference": "Server Time",
+    "featuredMemories": [
+      "Sylus: Radiant Brilliance"
+    ]
+  },
+  {
     "page": "Rebooting Dreams",
     "name": "Rebooting Dreams",
     "kind": "limited",

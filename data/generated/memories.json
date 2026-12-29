@@ -1,5 +1,162 @@
 [
   {
+    "page": "Sylus: Hushed Floratale",
+    "name": "Sylus: Hushed Floratale",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Hushed Floratale",
+    "rarity": "5",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2026-12-18 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Event"
+    ],
+    "sourcePages": [
+      "Heartfelt Gift"
+    ]
+  },
+  {
+    "page": "Xavier: Everlight Wilting",
+    "name": "Xavier: Everlight Wilting",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Everlight Wilting",
+    "rarity": "5",
+    "stellactrumType": "Pearl",
+    "slotType": "Solar",
+    "talent": "DEF",
+    "releaseDate": "2026-12-03 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Immortal's Lullaby"
+    ],
+    "memoryPair": "EV"
+  },
+  {
+    "page": "Xavier: Everlight Firstcall",
+    "name": "Xavier: Everlight Firstcall",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Everlight Firstcall",
+    "rarity": "5",
+    "stellactrumType": "Pearl",
+    "slotType": "Solar",
+    "talent": "DEF",
+    "releaseDate": "2026-12-03 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Immortal's Lullaby"
+    ],
+    "memoryPair": "EV"
+  },
+  {
+    "page": "Xavier: Starwoven Night",
+    "name": "Xavier: Starwoven Night",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Starwoven Night",
+    "rarity": "4",
+    "stellactrumType": "Violet",
+    "slotType": "Solar",
+    "talent": "HP",
+    "releaseDate": "2026-12-03 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Event",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Obtain from",
+      "Lightbound Path",
+      "Galaxy Explorer"
+    ],
+    "memoryPair": "SQ"
+  },
+  {
+    "page": "Xavier: Starwoven Bliss",
+    "name": "Xavier: Starwoven Bliss",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Starwoven Bliss",
+    "rarity": "4",
+    "stellactrumType": "Violet",
+    "slotType": "Solar",
+    "talent": "HP",
+    "releaseDate": "2026-12-03 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Event",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Complete",
+      "Xavier: King of Elvenlume Rehearsal",
+      "Galaxy Explorer"
+    ],
+    "memoryPair": "SQ"
+  },
+  {
+    "page": "Xavier: Star Touch",
+    "name": "Xavier: Star Touch",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Star Touch",
+    "rarity": "3",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2026-12-03 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Event"
+    ],
+    "sourcePages": [
+      "Purchase in",
+      "Worldly Wares"
+    ]
+  },
+  {
+    "page": "Sylus: Abyss Recalled",
+    "name": "Sylus: Abyss Recalled",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Abyss Recalled",
+    "rarity": "5",
+    "stellactrumType": "Ruby",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2026-11-25 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Event",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Peril Forth",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Zayne: Sips of Sweetness",
+    "name": "Zayne: Sips of Sweetness",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Sips of Sweetness",
+    "rarity": "4",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2026-11-25 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Event"
+    ],
+    "sourcePages": [
+      "10 Days With You"
+    ]
+  },
+  {
     "page": "Zayne: Shattered Simulacrum",
     "name": "Zayne: Shattered Simulacrum",
     "featuredCharacter": "Zayne",
@@ -475,8 +632,8 @@
       "Galaxy Explorer"
     ],
     "sourcePages": [
-      "Complete",
-      "Rafayel: Vermilion Martial God Rehearsal",
+      "Obtain from",
+      "Roaming Trails",
       "Galaxy Explorer"
     ],
     "memoryPair": "SF"
@@ -3176,6 +3333,75 @@
     ]
   },
   {
+    "page": "Caleb: Summer's Echo",
+    "name": "Caleb: Summer's Echo",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Summer's Echo",
+    "rarity": "4",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2025-01-22 12:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Caleb: Stage Observer",
+    "name": "Caleb: Stage Observer",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Stage Observer",
+    "rarity": "4",
+    "stellactrumType": "Ruby",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2025-01-22 12:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Caleb: Skyline",
+    "name": "Caleb: Skyline",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Skyline",
+    "rarity": "4",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2025-01-22 12:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
     "page": "Caleb: Longtime Yesterday",
     "name": "Caleb: Longtime Yesterday",
     "featuredCharacter": "Caleb",
@@ -3216,6 +3442,29 @@
       "Galaxy Explorer"
     ],
     "memoryPair": "LO"
+  },
+  {
+    "page": "Caleb: Borrowed Promise",
+    "name": "Caleb: Borrowed Promise",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Borrowed Promise",
+    "rarity": "4",
+    "stellactrumType": "Ruby",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2025-01-22 12:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
   },
   {
     "page": "Caleb: Stay In Touch",
@@ -4569,9 +4818,9 @@
     "featuredCharacter": "Sylus",
     "icon": "Sylus Immobilized",
     "rarity": "5",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Sapphire",
     "slotType": "Lunar",
-    "talent": "ATK",
+    "talent": "DEF",
     "releaseDate": "2024-07-15 12:00:00",
     "timeReference": "UTC+8",
     "sources": [
@@ -4622,6 +4871,29 @@
       "Xspace Echo"
     ],
     "memoryPair": "CA"
+  },
+  {
+    "page": "Sylus: Tender Curve",
+    "name": "Sylus: Tender Curve",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Tender Curve",
+    "rarity": "4",
+    "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2024-07-15 12:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
   },
   {
     "page": "Sylus: Razor's Grip",
@@ -4682,6 +4954,75 @@
     "sourcePages": [
       "Promise Season 4",
       "Promise Seasons 4 & 5 Rerun"
+    ]
+  },
+  {
+    "page": "Sylus: Melodic Weave",
+    "name": "Sylus: Melodic Weave",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Melodic Weave",
+    "rarity": "4",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2024-07-15 12:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Sylus: Continuous Symphony",
+    "name": "Sylus: Continuous Symphony",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Continuous Symphony",
+    "rarity": "4",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-07-15 12:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Sylus: Awaiting",
+    "name": "Sylus: Awaiting",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Awaiting",
+    "rarity": "4",
+    "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-07-15 12:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
     ]
   },
   {
@@ -6894,98 +7235,6 @@
     ]
   },
   {
-    "page": "Sylus: Tender Curve",
-    "name": "Sylus: Tender Curve",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Tender Curve",
-    "rarity": "4",
-    "stellactrumType": "Pearl",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Sylus: Melodic Weave",
-    "name": "Sylus: Melodic Weave",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Melodic Weave",
-    "rarity": "4",
-    "stellactrumType": "Sapphire",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Sylus: Continuous Symphony",
-    "name": "Sylus: Continuous Symphony",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Continuous Symphony",
-    "rarity": "4",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Sylus: Awaiting",
-    "name": "Sylus: Awaiting",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Awaiting",
-    "rarity": "4",
-    "stellactrumType": "Pearl",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
     "page": "Rafayel: When Light Falls",
     "name": "Rafayel: When Light Falls",
     "featuredCharacter": "Rafayel",
@@ -7458,98 +7707,6 @@
     "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Caleb: Summer's Echo",
-    "name": "Caleb: Summer's Echo",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Summer's Echo",
-    "rarity": "4",
-    "stellactrumType": "Violet",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Caleb: Stage Observer",
-    "name": "Caleb: Stage Observer",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Stage Observer",
-    "rarity": "4",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Caleb: Skyline",
-    "name": "Caleb: Skyline",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Skyline",
-    "rarity": "4",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Caleb: Borrowed Promise",
-    "name": "Caleb: Borrowed Promise",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Borrowed Promise",
-    "rarity": "4",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "DEF",
     "releaseDate": "2024-01-18 09:00:00",
     "timeReference": "UTC+8",
     "sources": [

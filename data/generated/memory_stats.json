@@ -118,11 +118,25 @@
     "baseCritRate": "2.6",
     "baseCritDamage": "0"
   },
+  "Sylus: Abyss Recalled": {
+    "baseHp": "2400",
+    "baseAtk": "120",
+    "baseDef": "66",
+    "baseCritRate": "2.6",
+    "baseCritDamage": "0"
+  },
   "Sylus: Autumn Eyes": {
     "baseHp": "1608",
     "baseAtk": "88",
     "baseDef": "40",
     "baseCritRate": "1.7",
+    "baseCritDamage": "0"
+  },
+  "Sylus: Hushed Floratale": {
+    "baseHp": "2640",
+    "baseAtk": "120",
+    "baseDef": "60",
+    "baseCritRate": "2.6",
     "baseCritDamage": "0"
   },
   "Sylus: Nightly Duet": {
@@ -160,6 +174,20 @@
     "baseCritRate": "2.6",
     "baseCritDamage": "0"
   },
+  "Xavier: Everlight Firstcall": {
+    "baseHp": "2400",
+    "baseAtk": "120",
+    "baseDef": "66",
+    "baseCritRate": "0",
+    "baseCritDamage": "5.2"
+  },
+  "Xavier: Everlight Wilting": {
+    "baseHp": "2400",
+    "baseAtk": "120",
+    "baseDef": "66",
+    "baseCritRate": "0",
+    "baseCritDamage": "5.2"
+  },
   "Xavier: Favored Exception": {
     "baseHp": "1608",
     "baseAtk": "88",
@@ -188,6 +216,27 @@
     "baseCritRate": "2.6",
     "baseCritDamage": "0"
   },
+  "Xavier: Star Touch": {
+    "baseHp": "1008",
+    "baseAtk": "50",
+    "baseDef": "27",
+    "baseCritRate": "1",
+    "baseCritDamage": "0"
+  },
+  "Xavier: Starwoven Bliss": {
+    "baseHp": "1768",
+    "baseAtk": "80",
+    "baseDef": "40",
+    "baseCritRate": "0",
+    "baseCritDamage": "3.4"
+  },
+  "Xavier: Starwoven Night": {
+    "baseHp": "1768",
+    "baseAtk": "80",
+    "baseDef": "40",
+    "baseCritRate": "0",
+    "baseCritDamage": "3.4"
+  },
   "Zayne: Framed Dusk": {
     "baseHp": "2640",
     "baseAtk": "120",
@@ -214,6 +263,13 @@
     "baseAtk": "132",
     "baseDef": "60",
     "baseCritRate": "2.6",
+    "baseCritDamage": "0"
+  },
+  "Zayne: Sips of Sweetness": {
+    "baseHp": "1608",
+    "baseAtk": "88",
+    "baseDef": "40",
+    "baseCritRate": "1.7",
     "baseCritDamage": "0"
   },
   "Zayne: When Embers Rise": {
