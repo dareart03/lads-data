@@ -157,50 +157,14 @@
     ]
   },
   {
-    "page": "Xavier: Program Fallacy",
-    "name": "Xavier: Program Fallacy",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Program Fallacy",
+    "page": "Caleb: Oneiric Protocol",
+    "name": "Caleb: Oneiric Protocol",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Oneiric Protocol",
     "rarity": "5",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Pearl",
     "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2026-11-06 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Rebooting Dreams"
-    ]
-  },
-  {
-    "page": "Zayne: Shattered Simulacrum",
-    "name": "Zayne: Shattered Simulacrum",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Shattered Simulacrum",
-    "rarity": "5",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2026-11-06 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Rebooting Dreams"
-    ]
-  },
-  {
-    "page": "Rafayel: Synced Drowning",
-    "name": "Rafayel: Synced Drowning",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Synced Drowning",
-    "rarity": "5",
-    "stellactrumType": "Sapphire",
-    "slotType": "Lunar",
-    "talent": "ATK",
+    "talent": "HP",
     "releaseDate": "2026-11-06 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -229,14 +193,50 @@
     ]
   },
   {
-    "page": "Caleb: Oneiric Protocol",
-    "name": "Caleb: Oneiric Protocol",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Oneiric Protocol",
+    "page": "Rafayel: Synced Drowning",
+    "name": "Rafayel: Synced Drowning",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Synced Drowning",
     "rarity": "5",
-    "stellactrumType": "Pearl",
+    "stellactrumType": "Sapphire",
     "slotType": "Lunar",
-    "talent": "HP",
+    "talent": "ATK",
+    "releaseDate": "2026-11-06 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Rebooting Dreams"
+    ]
+  },
+  {
+    "page": "Zayne: Shattered Simulacrum",
+    "name": "Zayne: Shattered Simulacrum",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Shattered Simulacrum",
+    "rarity": "5",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2026-11-06 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Rebooting Dreams"
+    ]
+  },
+  {
+    "page": "Xavier: Program Fallacy",
+    "name": "Xavier: Program Fallacy",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Program Fallacy",
+    "rarity": "5",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "DEF",
     "releaseDate": "2026-11-06 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -265,12 +265,12 @@
     ]
   },
   {
-    "page": "Xavier: Favored Exception",
-    "name": "Xavier: Favored Exception",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Favored Exception",
+    "page": "Caleb: Glistening Intent",
+    "name": "Caleb: Glistening Intent",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Glistening Intent",
     "rarity": "4",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Violet",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2026-10-21 05:00:00",
@@ -283,12 +283,12 @@
     ]
   },
   {
-    "page": "Caleb: Glistening Intent",
-    "name": "Caleb: Glistening Intent",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Glistening Intent",
+    "page": "Xavier: Favored Exception",
+    "name": "Xavier: Favored Exception",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Favored Exception",
     "rarity": "4",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Emerald",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2026-10-21 05:00:00",
@@ -356,48 +356,12 @@
     ]
   },
   {
-    "page": "Xavier: Bound by Starlight",
-    "name": "Xavier: Bound by Starlight",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Bound by Starlight",
-    "rarity": "5",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2026-09-22 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "A Night That Never Ends"
-    ]
-  },
-  {
-    "page": "Zayne: Past Midnight",
-    "name": "Zayne: Past Midnight",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Past Midnight",
+    "page": "Caleb: Spoils of Night",
+    "name": "Caleb: Spoils of Night",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Spoils of Night",
     "rarity": "5",
     "stellactrumType": "Violet",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2026-09-22 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "A Night That Never Ends"
-    ]
-  },
-  {
-    "page": "Rafayel: Alluring Hues",
-    "name": "Rafayel: Alluring Hues",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Alluring Hues",
-    "rarity": "5",
-    "stellactrumType": "Pearl",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2026-09-22 05:00:00",
@@ -428,14 +392,50 @@
     ]
   },
   {
-    "page": "Caleb: Spoils of Night",
-    "name": "Caleb: Spoils of Night",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Spoils of Night",
+    "page": "Rafayel: Alluring Hues",
+    "name": "Rafayel: Alluring Hues",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Alluring Hues",
+    "rarity": "5",
+    "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2026-09-22 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "A Night That Never Ends"
+    ]
+  },
+  {
+    "page": "Zayne: Past Midnight",
+    "name": "Zayne: Past Midnight",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Past Midnight",
     "rarity": "5",
     "stellactrumType": "Violet",
     "slotType": "Lunar",
-    "talent": "HP",
+    "talent": "DEF",
+    "releaseDate": "2026-09-22 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "A Night That Never Ends"
+    ]
+  },
+  {
+    "page": "Xavier: Bound by Starlight",
+    "name": "Xavier: Bound by Starlight",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Bound by Starlight",
+    "rarity": "5",
+    "stellactrumType": "Amber",
+    "slotType": "Lunar",
+    "talent": "DEF",
     "releaseDate": "2026-09-22 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -503,21 +503,21 @@
     ]
   },
   {
-    "page": "Rafayel: Sunny Swing",
-    "name": "Rafayel: Sunny Swing",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Sunny Swing",
+    "page": "Caleb: Vivid Strokes",
+    "name": "Caleb: Vivid Strokes",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Vivid Strokes",
     "rarity": "4",
-    "stellactrumType": "Sapphire",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2026-08-24 05:00:00",
     "timeReference": "Server Time",
     "sources": [
-      "Promise"
+      "Event"
     ],
     "sourcePages": [
-      "Promise Season 17"
+      "10 Days With You"
     ]
   },
   {
@@ -539,21 +539,21 @@
     ]
   },
   {
-    "page": "Caleb: Vivid Strokes",
-    "name": "Caleb: Vivid Strokes",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Vivid Strokes",
+    "page": "Rafayel: Sunny Swing",
+    "name": "Rafayel: Sunny Swing",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Sunny Swing",
     "rarity": "4",
-    "stellactrumType": "Ruby",
+    "stellactrumType": "Sapphire",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2026-08-24 05:00:00",
     "timeReference": "Server Time",
     "sources": [
-      "Event"
+      "Promise"
     ],
     "sourcePages": [
-      "10 Days With You"
+      "Promise Season 17"
     ]
   },
   {
@@ -696,24 +696,6 @@
     ]
   },
   {
-    "page": "Xavier: Beachside Victory",
-    "name": "Xavier: Beachside Victory",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Beachside Victory",
-    "rarity": "4",
-    "stellactrumType": "Violet",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2026-06-27 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Promise"
-    ],
-    "sourcePages": [
-      "Promise Season 16"
-    ]
-  },
-  {
     "page": "Zayne: Your Voice",
     "name": "Zayne: Your Voice",
     "featuredCharacter": "Zayne",
@@ -732,50 +714,32 @@
     ]
   },
   {
-    "page": "Xavier: Runaway Hearts",
-    "name": "Xavier: Runaway Hearts",
+    "page": "Xavier: Beachside Victory",
+    "name": "Xavier: Beachside Victory",
     "featuredCharacter": "Xavier",
-    "icon": "Xavier Runaway Hearts",
-    "rarity": "5",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2026-06-17 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Once Upon a Frame"
-    ]
-  },
-  {
-    "page": "Zayne: Dawn and Devotion",
-    "name": "Zayne: Dawn and Devotion",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Dawn and Devotion",
-    "rarity": "5",
-    "stellactrumType": "Sapphire",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2026-06-17 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Once Upon a Frame"
-    ]
-  },
-  {
-    "page": "Rafayel: Sunset on Canvas",
-    "name": "Rafayel: Sunset on Canvas",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Sunset on Canvas",
-    "rarity": "5",
+    "icon": "Xavier Beachside Victory",
+    "rarity": "4",
     "stellactrumType": "Violet",
     "slotType": "Lunar",
-    "talent": "HP",
+    "talent": "ATK",
+    "releaseDate": "2026-06-27 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Promise"
+    ],
+    "sourcePages": [
+      "Promise Season 16"
+    ]
+  },
+  {
+    "page": "Caleb: Up Close",
+    "name": "Caleb: Up Close",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Up Close",
+    "rarity": "5",
+    "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "DEF",
     "releaseDate": "2026-06-17 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -804,12 +768,48 @@
     ]
   },
   {
-    "page": "Caleb: Up Close",
-    "name": "Caleb: Up Close",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Up Close",
+    "page": "Rafayel: Sunset on Canvas",
+    "name": "Rafayel: Sunset on Canvas",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Sunset on Canvas",
     "rarity": "5",
-    "stellactrumType": "Pearl",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2026-06-17 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Once Upon a Frame"
+    ]
+  },
+  {
+    "page": "Zayne: Dawn and Devotion",
+    "name": "Zayne: Dawn and Devotion",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Dawn and Devotion",
+    "rarity": "5",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2026-06-17 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Once Upon a Frame"
+    ]
+  },
+  {
+    "page": "Xavier: Runaway Hearts",
+    "name": "Xavier: Runaway Hearts",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Runaway Hearts",
+    "rarity": "5",
+    "stellactrumType": "Emerald",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2026-06-17 05:00:00",
@@ -913,24 +913,6 @@
     ]
   },
   {
-    "page": "Rafayel: Trueheart Flip",
-    "name": "Rafayel: Trueheart Flip",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Trueheart Flip",
-    "rarity": "4",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2026-04-30 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Promise"
-    ],
-    "sourcePages": [
-      "Promise Season 15"
-    ]
-  },
-  {
     "page": "Caleb: Spotlit Gaze",
     "name": "Caleb: Spotlit Gaze",
     "featuredCharacter": "Caleb",
@@ -949,46 +931,28 @@
     ]
   },
   {
-    "page": "Xavier: Sunken Glow",
-    "name": "Xavier: Sunken Glow",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Sunken Glow",
-    "rarity": "5",
-    "stellactrumType": "Pearl",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2026-04-30 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Lingering Lust"
-    ]
-  },
-  {
-    "page": "Zayne: Silent Underflow",
-    "name": "Zayne: Silent Underflow",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Silent Underflow",
-    "rarity": "5",
-    "stellactrumType": "Pearl",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2026-04-30 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Lingering Lust"
-    ]
-  },
-  {
-    "page": "Rafayel: Rippling Blossoms",
-    "name": "Rafayel: Rippling Blossoms",
+    "page": "Rafayel: Trueheart Flip",
+    "name": "Rafayel: Trueheart Flip",
     "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Rippling Blossoms",
+    "icon": "Rafayel Trueheart Flip",
+    "rarity": "4",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2026-04-30 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Promise"
+    ],
+    "sourcePages": [
+      "Promise Season 15"
+    ]
+  },
+  {
+    "page": "Caleb: Vinesurge Instinct",
+    "name": "Caleb: Vinesurge Instinct",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Vinesurge Instinct",
     "rarity": "5",
     "stellactrumType": "Amber",
     "slotType": "Lunar",
@@ -1021,12 +985,48 @@
     ]
   },
   {
-    "page": "Caleb: Vinesurge Instinct",
-    "name": "Caleb: Vinesurge Instinct",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Vinesurge Instinct",
+    "page": "Rafayel: Rippling Blossoms",
+    "name": "Rafayel: Rippling Blossoms",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Rippling Blossoms",
     "rarity": "5",
     "stellactrumType": "Amber",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2026-04-30 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Lingering Lust"
+    ]
+  },
+  {
+    "page": "Zayne: Silent Underflow",
+    "name": "Zayne: Silent Underflow",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Silent Underflow",
+    "rarity": "5",
+    "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2026-04-30 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Lingering Lust"
+    ]
+  },
+  {
+    "page": "Xavier: Sunken Glow",
+    "name": "Xavier: Sunken Glow",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Sunken Glow",
+    "rarity": "5",
+    "stellactrumType": "Pearl",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2026-04-30 05:00:00",
@@ -1236,14 +1236,14 @@
     ]
   },
   {
-    "page": "Zayne: Chasing Silhouettes",
-    "name": "Zayne: Chasing Silhouettes",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Chasing Silhouettes",
+    "page": "Sylus: Rosy Hues",
+    "name": "Sylus: Rosy Hues",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Rosy Hues",
     "rarity": "4",
-    "stellactrumType": "Amber",
+    "stellactrumType": "Violet",
     "slotType": "Lunar",
-    "talent": "ATK",
+    "talent": "DEF",
     "releaseDate": "2026-03-01 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -1254,14 +1254,14 @@
     ]
   },
   {
-    "page": "Sylus: Rosy Hues",
-    "name": "Sylus: Rosy Hues",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Rosy Hues",
+    "page": "Zayne: Chasing Silhouettes",
+    "name": "Zayne: Chasing Silhouettes",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Chasing Silhouettes",
     "rarity": "4",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
-    "talent": "DEF",
+    "talent": "ATK",
     "releaseDate": "2026-03-01 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -1290,50 +1290,14 @@
     ]
   },
   {
-    "page": "Xavier: Blades with Blossoms",
-    "name": "Xavier: Blades with Blossoms",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Blades with Blossoms",
+    "page": "Caleb: Clearday Return",
+    "name": "Caleb: Clearday Return",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Clearday Return",
     "rarity": "5",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "HP",
-    "releaseDate": "2026-02-10 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Mortality's Tenderness"
-    ]
-  },
-  {
-    "page": "Zayne: Entwined Kites",
-    "name": "Zayne: Entwined Kites",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Entwined Kites",
-    "rarity": "5",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2026-02-10 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Mortality's Tenderness"
-    ]
-  },
-  {
-    "page": "Rafayel: Carved Gemheart",
-    "name": "Rafayel: Carved Gemheart",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Carved Gemheart",
-    "rarity": "5",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "DEF",
     "releaseDate": "2026-02-10 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -1362,12 +1326,48 @@
     ]
   },
   {
-    "page": "Caleb: Clearday Return",
-    "name": "Caleb: Clearday Return",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Clearday Return",
+    "page": "Rafayel: Carved Gemheart",
+    "name": "Rafayel: Carved Gemheart",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Carved Gemheart",
     "rarity": "5",
-    "stellactrumType": "Ruby",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2026-02-10 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Mortality's Tenderness"
+    ]
+  },
+  {
+    "page": "Zayne: Entwined Kites",
+    "name": "Zayne: Entwined Kites",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Entwined Kites",
+    "rarity": "5",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2026-02-10 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Mortality's Tenderness"
+    ]
+  },
+  {
+    "page": "Xavier: Blades with Blossoms",
+    "name": "Xavier: Blades with Blossoms",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Blades with Blossoms",
+    "rarity": "5",
+    "stellactrumType": "Violet",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2026-02-10 05:00:00",
@@ -1416,24 +1416,6 @@
     ]
   },
   {
-    "page": "Xavier: Firelit Embrace",
-    "name": "Xavier: Firelit Embrace",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Firelit Embrace",
-    "rarity": "4",
-    "stellactrumType": "Pearl",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2025-12-31 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Promise"
-    ],
-    "sourcePages": [
-      "Promise Season 13"
-    ]
-  },
-  {
     "page": "Caleb: Held Orchard",
     "name": "Caleb: Held Orchard",
     "featuredCharacter": "Caleb",
@@ -1452,12 +1434,68 @@
     ]
   },
   {
-    "page": "Xavier: Celestial Yearn",
-    "name": "Xavier: Celestial Yearn",
+    "page": "Xavier: Firelit Embrace",
+    "name": "Xavier: Firelit Embrace",
     "featuredCharacter": "Xavier",
-    "icon": "Xavier Celestial Yearn",
+    "icon": "Xavier Firelit Embrace",
     "rarity": "4",
-    "stellactrumType": "Ruby",
+    "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2025-12-31 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Promise"
+    ],
+    "sourcePages": [
+      "Promise Season 13"
+    ]
+  },
+  {
+    "page": "Caleb: Verdant Wetlands",
+    "name": "Caleb: Verdant Wetlands",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Verdant Wetlands",
+    "rarity": "4",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2025-12-31 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Memory Chest"
+    ],
+    "sourcePages": [
+      "Complete Event Tasks in",
+      "Illusia Locus"
+    ]
+  },
+  {
+    "page": "Sylus: Grasped Dominion",
+    "name": "Sylus: Grasped Dominion",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Grasped Dominion",
+    "rarity": "4",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2025-12-31 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Memory Chest"
+    ],
+    "sourcePages": [
+      "Complete Event Tasks in",
+      "Illusia Locus"
+    ]
+  },
+  {
+    "page": "Rafayel: Eventide Recitative",
+    "name": "Rafayel: Eventide Recitative",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Eventide Recitative",
+    "rarity": "4",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2025-12-31 05:00:00",
@@ -1490,105 +1528,31 @@
     ]
   },
   {
-    "page": "Rafayel: Eventide Recitative",
-    "name": "Rafayel: Eventide Recitative",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Eventide Recitative",
-    "rarity": "4",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2025-12-31 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Memory Chest"
-    ],
-    "sourcePages": [
-      "Complete Event Tasks in",
-      "Illusia Locus"
-    ]
-  },
-  {
-    "page": "Sylus: Grasped Dominion",
-    "name": "Sylus: Grasped Dominion",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Grasped Dominion",
-    "rarity": "4",
-    "stellactrumType": "Sapphire",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2025-12-31 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Memory Chest"
-    ],
-    "sourcePages": [
-      "Complete Event Tasks in",
-      "Illusia Locus"
-    ]
-  },
-  {
-    "page": "Caleb: Verdant Wetlands",
-    "name": "Caleb: Verdant Wetlands",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Verdant Wetlands",
-    "rarity": "4",
-    "stellactrumType": "Sapphire",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2025-12-31 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Memory Chest"
-    ],
-    "sourcePages": [
-      "Complete Event Tasks in",
-      "Illusia Locus"
-    ]
-  },
-  {
-    "page": "Xavier: Eulogy of Light",
-    "name": "Xavier: Eulogy of Light",
+    "page": "Xavier: Celestial Yearn",
+    "name": "Xavier: Celestial Yearn",
     "featuredCharacter": "Xavier",
-    "icon": "Xavier Eulogy of Light",
+    "icon": "Xavier Celestial Yearn",
+    "rarity": "4",
+    "stellactrumType": "Ruby",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2025-12-31 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Memory Chest"
+    ],
+    "sourcePages": [
+      "Complete Event Tasks in",
+      "Illusia Locus"
+    ]
+  },
+  {
+    "page": "Caleb: Imperial Thronesong",
+    "name": "Caleb: Imperial Thronesong",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Imperial Thronesong",
     "rarity": "5",
     "stellactrumType": "Sapphire",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2025-12-31 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Throne of Eros"
-    ]
-  },
-  {
-    "page": "Zayne: Aeon's Canon",
-    "name": "Zayne: Aeon's Canon",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Aeon's Canon",
-    "rarity": "5",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2025-12-31 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Throne of Eros"
-    ]
-  },
-  {
-    "page": "Rafayel: Fires of Devotion",
-    "name": "Rafayel: Fires of Devotion",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Fires of Devotion",
-    "rarity": "5",
-    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2025-12-31 05:00:00",
@@ -1619,12 +1583,12 @@
     ]
   },
   {
-    "page": "Caleb: Imperial Thronesong",
-    "name": "Caleb: Imperial Thronesong",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Imperial Thronesong",
+    "page": "Rafayel: Fires of Devotion",
+    "name": "Rafayel: Fires of Devotion",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Fires of Devotion",
     "rarity": "5",
-    "stellactrumType": "Sapphire",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2025-12-31 05:00:00",
@@ -1634,6 +1598,60 @@
     ],
     "sourcePages": [
       "Throne of Eros"
+    ]
+  },
+  {
+    "page": "Zayne: Aeon's Canon",
+    "name": "Zayne: Aeon's Canon",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Aeon's Canon",
+    "rarity": "5",
+    "stellactrumType": "Amber",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2025-12-31 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Throne of Eros"
+    ]
+  },
+  {
+    "page": "Xavier: Eulogy of Light",
+    "name": "Xavier: Eulogy of Light",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Eulogy of Light",
+    "rarity": "5",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2025-12-31 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Throne of Eros"
+    ]
+  },
+  {
+    "page": "Caleb: Indulgent Scheme",
+    "name": "Caleb: Indulgent Scheme",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Indulgent Scheme",
+    "rarity": "5",
+    "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2025-12-18 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Indulgent Scheme"
     ]
   },
   {
@@ -1654,24 +1672,6 @@
     "sourcePages": [
       "Heartfelt Gift",
       "Wishing Well"
-    ]
-  },
-  {
-    "page": "Caleb: Indulgent Scheme",
-    "name": "Caleb: Indulgent Scheme",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Indulgent Scheme",
-    "rarity": "5",
-    "stellactrumType": "Pearl",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2025-12-18 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Indulgent Scheme"
     ]
   },
   {
@@ -1796,24 +1796,6 @@
     ]
   },
   {
-    "page": "Zayne: Holding Autumn",
-    "name": "Zayne: Holding Autumn",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Holding Autumn",
-    "rarity": "4",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2025-10-29 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Promise"
-    ],
-    "sourcePages": [
-      "Promise Season 12"
-    ]
-  },
-  {
     "page": "Rafayel: Sunlit Raindrops",
     "name": "Rafayel: Sunlit Raindrops",
     "featuredCharacter": "Rafayel",
@@ -1832,48 +1814,30 @@
     ]
   },
   {
-    "page": "Xavier: Offbeat Track",
-    "name": "Xavier: Offbeat Track",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Offbeat Track",
-    "rarity": "5",
-    "stellactrumType": "Violet",
+    "page": "Zayne: Holding Autumn",
+    "name": "Zayne: Holding Autumn",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Holding Autumn",
+    "rarity": "4",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2025-10-29 05:00:00",
     "timeReference": "Server Time",
     "sources": [
-      "Limited Wish Pool"
+      "Promise"
     ],
     "sourcePages": [
-      "Heartbeats Ablaze"
+      "Promise Season 12"
     ]
   },
   {
-    "page": "Zayne: Chilling Crescendo",
-    "name": "Zayne: Chilling Crescendo",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Chilling Crescendo",
+    "page": "Caleb: Passionate Overload",
+    "name": "Caleb: Passionate Overload",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Passionate Overload",
     "rarity": "5",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2025-10-29 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Heartbeats Ablaze"
-    ]
-  },
-  {
-    "page": "Rafayel: Ignited Echoes",
-    "name": "Rafayel: Ignited Echoes",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Ignited Echoes",
-    "rarity": "5",
-    "stellactrumType": "Amber",
+    "stellactrumType": "Sapphire",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2025-10-29 05:00:00",
@@ -1904,14 +1868,50 @@
     ]
   },
   {
-    "page": "Caleb: Passionate Overload",
-    "name": "Caleb: Passionate Overload",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Passionate Overload",
+    "page": "Rafayel: Ignited Echoes",
+    "name": "Rafayel: Ignited Echoes",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Ignited Echoes",
     "rarity": "5",
-    "stellactrumType": "Sapphire",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "DEF",
+    "releaseDate": "2025-10-29 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Heartbeats Ablaze"
+    ]
+  },
+  {
+    "page": "Zayne: Chilling Crescendo",
+    "name": "Zayne: Chilling Crescendo",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Chilling Crescendo",
+    "rarity": "5",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2025-10-29 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Heartbeats Ablaze"
+    ]
+  },
+  {
+    "page": "Xavier: Offbeat Track",
+    "name": "Xavier: Offbeat Track",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Offbeat Track",
+    "rarity": "5",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "ATK",
     "releaseDate": "2025-10-29 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -2137,14 +2137,14 @@
     ]
   },
   {
-    "page": "Sylus: Shared Bliss",
-    "name": "Sylus: Shared Bliss",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Shared Bliss",
+    "page": "Caleb: Burnline",
+    "name": "Caleb: Burnline",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Burnline",
     "rarity": "4",
-    "stellactrumType": "Pearl",
+    "stellactrumType": "Violet",
     "slotType": "Lunar",
-    "talent": "ATK",
+    "talent": "HP",
     "releaseDate": "2025-08-31 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -2155,14 +2155,14 @@
     ]
   },
   {
-    "page": "Caleb: Burnline",
-    "name": "Caleb: Burnline",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Burnline",
+    "page": "Sylus: Shared Bliss",
+    "name": "Sylus: Shared Bliss",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Shared Bliss",
     "rarity": "4",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Pearl",
     "slotType": "Lunar",
-    "talent": "HP",
+    "talent": "ATK",
     "releaseDate": "2025-08-31 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -2191,50 +2191,14 @@
     ]
   },
   {
-    "page": "Xavier: Coolsplash Soak",
-    "name": "Xavier: Coolsplash Soak",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Coolsplash Soak",
-    "rarity": "5",
-    "stellactrumType": "Sapphire",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2025-08-12 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "You And Midsummer"
-    ]
-  },
-  {
-    "page": "Zayne: Runaway Waves",
-    "name": "Zayne: Runaway Waves",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Runaway Waves",
+    "page": "Caleb: Clearwind Glide",
+    "name": "Caleb: Clearwind Glide",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Clearwind Glide",
     "rarity": "5",
     "stellactrumType": "Violet",
     "slotType": "Lunar",
     "talent": "HP",
-    "releaseDate": "2025-08-12 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "You And Midsummer"
-    ]
-  },
-  {
-    "page": "Rafayel: Heatwave Torrent",
-    "name": "Rafayel: Heatwave Torrent",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Heatwave Torrent",
-    "rarity": "5",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "ATK",
     "releaseDate": "2025-08-12 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -2263,12 +2227,48 @@
     ]
   },
   {
-    "page": "Caleb: Clearwind Glide",
-    "name": "Caleb: Clearwind Glide",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Clearwind Glide",
+    "page": "Rafayel: Heatwave Torrent",
+    "name": "Rafayel: Heatwave Torrent",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Heatwave Torrent",
+    "rarity": "5",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2025-08-12 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "You And Midsummer"
+    ]
+  },
+  {
+    "page": "Zayne: Runaway Waves",
+    "name": "Zayne: Runaway Waves",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Runaway Waves",
     "rarity": "5",
     "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2025-08-12 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "You And Midsummer"
+    ]
+  },
+  {
+    "page": "Xavier: Coolsplash Soak",
+    "name": "Xavier: Coolsplash Soak",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Coolsplash Soak",
+    "rarity": "5",
+    "stellactrumType": "Sapphire",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2025-08-12 05:00:00",
@@ -2422,24 +2422,6 @@
     ]
   },
   {
-    "page": "Xavier: Nocturnal Hunt",
-    "name": "Xavier: Nocturnal Hunt",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Nocturnal Hunt",
-    "rarity": "4",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2025-07-03 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Promise"
-    ],
-    "sourcePages": [
-      "Promise Season 10"
-    ]
-  },
-  {
     "page": "Zayne: Morning Drift",
     "name": "Zayne: Morning Drift",
     "featuredCharacter": "Zayne",
@@ -2458,48 +2440,30 @@
     ]
   },
   {
-    "page": "Xavier: Starfall Sanctuary",
-    "name": "Xavier: Starfall Sanctuary",
+    "page": "Xavier: Nocturnal Hunt",
+    "name": "Xavier: Nocturnal Hunt",
     "featuredCharacter": "Xavier",
-    "icon": "Xavier Starfall Sanctuary",
-    "rarity": "5",
-    "stellactrumType": "Emerald",
+    "icon": "Xavier Nocturnal Hunt",
+    "rarity": "4",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2025-07-03 05:00:00",
     "timeReference": "Server Time",
     "sources": [
-      "Limited Wish Pool"
+      "Promise"
     ],
     "sourcePages": [
-      "Witnessed By Deepspace"
+      "Promise Season 10"
     ]
   },
   {
-    "page": "Zayne: Iceborn Warmth",
-    "name": "Zayne: Iceborn Warmth",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Iceborn Warmth",
+    "page": "Caleb: Wayward Wonderland",
+    "name": "Caleb: Wayward Wonderland",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Wayward Wonderland",
     "rarity": "5",
-    "stellactrumType": "Sapphire",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2025-07-03 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Witnessed By Deepspace"
-    ]
-  },
-  {
-    "page": "Rafayel: Destined Dawntide",
-    "name": "Rafayel: Destined Dawntide",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Destined Dawntide",
-    "rarity": "5",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2025-07-03 05:00:00",
@@ -2530,12 +2494,48 @@
     ]
   },
   {
-    "page": "Caleb: Wayward Wonderland",
-    "name": "Caleb: Wayward Wonderland",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Wayward Wonderland",
+    "page": "Rafayel: Destined Dawntide",
+    "name": "Rafayel: Destined Dawntide",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Destined Dawntide",
     "rarity": "5",
-    "stellactrumType": "Ruby",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2025-07-03 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Witnessed By Deepspace"
+    ]
+  },
+  {
+    "page": "Zayne: Iceborn Warmth",
+    "name": "Zayne: Iceborn Warmth",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Iceborn Warmth",
+    "rarity": "5",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2025-07-03 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Witnessed By Deepspace"
+    ]
+  },
+  {
+    "page": "Xavier: Starfall Sanctuary",
+    "name": "Xavier: Starfall Sanctuary",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Starfall Sanctuary",
+    "rarity": "5",
+    "stellactrumType": "Emerald",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2025-07-03 05:00:00",
@@ -2725,21 +2725,21 @@
     ]
   },
   {
-    "page": "Xavier: Horizon's Pulse",
-    "name": "Xavier: Horizon's Pulse",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Horizon's Pulse",
+    "page": "Sylus: Freefall Gambit",
+    "name": "Sylus: Freefall Gambit",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Freefall Gambit",
     "rarity": "4",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2025-05-06 05:00:00",
     "timeReference": "Server Time",
     "sources": [
-      "Event"
+      "Promise"
     ],
     "sourcePages": [
-      "10 Days With You"
+      "Promise Season 9"
     ]
   },
   {
@@ -2761,28 +2761,64 @@
     ]
   },
   {
-    "page": "Sylus: Freefall Gambit",
-    "name": "Sylus: Freefall Gambit",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Freefall Gambit",
+    "page": "Xavier: Horizon's Pulse",
+    "name": "Xavier: Horizon's Pulse",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Horizon's Pulse",
     "rarity": "4",
-    "stellactrumType": "Ruby",
+    "stellactrumType": "Emerald",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2025-05-06 05:00:00",
     "timeReference": "Server Time",
     "sources": [
-      "Promise"
+      "Event"
     ],
     "sourcePages": [
-      "Promise Season 9"
+      "10 Days With You"
     ]
   },
   {
-    "page": "Xavier: Inflorescence Imprints",
-    "name": "Xavier: Inflorescence Imprints",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Inflorescence Imprints",
+    "page": "Caleb: Floating Floraletter",
+    "name": "Caleb: Floating Floraletter",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Floating Floraletter",
+    "rarity": "5",
+    "stellactrumType": "Ruby",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2025-04-30 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Spring and Flowers"
+    ]
+  },
+  {
+    "page": "Sylus: Valleydream Bloom",
+    "name": "Sylus: Valleydream Bloom",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Valleydream Bloom",
+    "rarity": "5",
+    "stellactrumType": "Amber",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2025-04-30 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Spring and Flowers"
+    ]
+  },
+  {
+    "page": "Rafayel: Wisteria Waltz",
+    "name": "Rafayel: Wisteria Waltz",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Wisteria Waltz",
     "rarity": "5",
     "stellactrumType": "Sapphire",
     "slotType": "Lunar",
@@ -2815,50 +2851,14 @@
     ]
   },
   {
-    "page": "Rafayel: Wisteria Waltz",
-    "name": "Rafayel: Wisteria Waltz",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Wisteria Waltz",
+    "page": "Xavier: Inflorescence Imprints",
+    "name": "Xavier: Inflorescence Imprints",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Inflorescence Imprints",
     "rarity": "5",
     "stellactrumType": "Sapphire",
     "slotType": "Lunar",
     "talent": "ATK",
-    "releaseDate": "2025-04-30 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Spring and Flowers"
-    ]
-  },
-  {
-    "page": "Sylus: Valleydream Bloom",
-    "name": "Sylus: Valleydream Bloom",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Valleydream Bloom",
-    "rarity": "5",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2025-04-30 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Spring and Flowers"
-    ]
-  },
-  {
-    "page": "Caleb: Floating Floraletter",
-    "name": "Caleb: Floating Floraletter",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Floating Floraletter",
-    "rarity": "5",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "DEF",
     "releaseDate": "2025-04-30 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -3047,12 +3047,12 @@
     ]
   },
   {
-    "page": "Xavier: Sweetness Pursuit",
-    "name": "Xavier: Sweetness Pursuit",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Sweetness Pursuit",
+    "page": "Caleb: Deceptive Solitude",
+    "name": "Caleb: Deceptive Solitude",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Deceptive Solitude",
     "rarity": "4",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2025-03-09 05:00:00",
@@ -3065,12 +3065,12 @@
     ]
   },
   {
-    "page": "Caleb: Deceptive Solitude",
-    "name": "Caleb: Deceptive Solitude",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Deceptive Solitude",
+    "page": "Xavier: Sweetness Pursuit",
+    "name": "Xavier: Sweetness Pursuit",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Sweetness Pursuit",
     "rarity": "4",
-    "stellactrumType": "Amber",
+    "stellactrumType": "Violet",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2025-03-09 05:00:00",
@@ -3139,12 +3139,12 @@
     ]
   },
   {
-    "page": "Xavier: Deluded Fiction",
-    "name": "Xavier: Deluded Fiction",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Deluded Fiction",
+    "page": "Caleb: Tainted Cuts",
+    "name": "Caleb: Tainted Cuts",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Tainted Cuts",
     "rarity": "5",
-    "stellactrumType": "Pearl",
+    "stellactrumType": "Violet",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2025-02-10 05:00:00",
@@ -3157,12 +3157,12 @@
     ]
   },
   {
-    "page": "Zayne: Immediate Disorder",
-    "name": "Zayne: Immediate Disorder",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Immediate Disorder",
+    "page": "Sylus: Innocent Birdcage",
+    "name": "Sylus: Innocent Birdcage",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Innocent Birdcage",
     "rarity": "5",
-    "stellactrumType": "Amber",
+    "stellactrumType": "Violet",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2025-02-10 05:00:00",
@@ -3193,12 +3193,12 @@
     ]
   },
   {
-    "page": "Sylus: Innocent Birdcage",
-    "name": "Sylus: Innocent Birdcage",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Innocent Birdcage",
+    "page": "Zayne: Immediate Disorder",
+    "name": "Zayne: Immediate Disorder",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Immediate Disorder",
     "rarity": "5",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2025-02-10 05:00:00",
@@ -3211,12 +3211,12 @@
     ]
   },
   {
-    "page": "Caleb: Tainted Cuts",
-    "name": "Caleb: Tainted Cuts",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Tainted Cuts",
+    "page": "Xavier: Deluded Fiction",
+    "name": "Xavier: Deluded Fiction",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Deluded Fiction",
     "rarity": "5",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Pearl",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2025-02-10 05:00:00",
@@ -3593,12 +3593,50 @@
     ]
   },
   {
-    "page": "Xavier: Twofold Heartbeat",
-    "name": "Xavier: Twofold Heartbeat",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Twofold Heartbeat",
+    "page": "Caleb: Intertwined Gold",
+    "name": "Caleb: Intertwined Gold",
+    "featuredCharacter": "Caleb",
+    "icon": "Caleb Intertwined Gold",
     "rarity": "4",
-    "stellactrumType": "Sapphire",
+    "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2025-01-22 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Event"
+    ],
+    "sourcePages": [
+      "Purchase in",
+      "Fortune Grocery"
+    ]
+  },
+  {
+    "page": "Sylus: Ordinary Traces",
+    "name": "Sylus: Ordinary Traces",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Ordinary Traces",
+    "rarity": "4",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2025-01-22 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Event"
+    ],
+    "sourcePages": [
+      "Purchase in",
+      "Fortune Grocery"
+    ]
+  },
+  {
+    "page": "Rafayel: Love's Silhouette",
+    "name": "Rafayel: Love's Silhouette",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Love's Silhouette",
+    "rarity": "4",
+    "stellactrumType": "Emerald",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2025-01-22 05:00:00",
@@ -3631,52 +3669,14 @@
     ]
   },
   {
-    "page": "Rafayel: Love's Silhouette",
-    "name": "Rafayel: Love's Silhouette",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Love's Silhouette",
+    "page": "Xavier: Twofold Heartbeat",
+    "name": "Xavier: Twofold Heartbeat",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Twofold Heartbeat",
     "rarity": "4",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Sapphire",
     "slotType": "Lunar",
     "talent": "HP",
-    "releaseDate": "2025-01-22 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Event"
-    ],
-    "sourcePages": [
-      "Purchase in",
-      "Fortune Grocery"
-    ]
-  },
-  {
-    "page": "Sylus: Ordinary Traces",
-    "name": "Sylus: Ordinary Traces",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Ordinary Traces",
-    "rarity": "4",
-    "stellactrumType": "Violet",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2025-01-22 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Event"
-    ],
-    "sourcePages": [
-      "Purchase in",
-      "Fortune Grocery"
-    ]
-  },
-  {
-    "page": "Caleb: Intertwined Gold",
-    "name": "Caleb: Intertwined Gold",
-    "featuredCharacter": "Caleb",
-    "icon": "Caleb Intertwined Gold",
-    "rarity": "4",
-    "stellactrumType": "Pearl",
-    "slotType": "Lunar",
-    "talent": "ATK",
     "releaseDate": "2025-01-22 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -3724,25 +3724,6 @@
     ]
   },
   {
-    "page": "Xavier: Love Syndrome",
-    "name": "Xavier: Love Syndrome",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Love Syndrome",
-    "rarity": "4",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2025-01-10 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Promise"
-    ],
-    "sourcePages": [
-      "Promise Season 7",
-      "Promise Seasons 6 & 7 Rerun"
-    ]
-  },
-  {
     "page": "Zayne: Steamy Proximity",
     "name": "Zayne: Steamy Proximity",
     "featuredCharacter": "Zayne",
@@ -3762,33 +3743,33 @@
     ]
   },
   {
-    "page": "Xavier: Planned Crush",
-    "name": "Xavier: Planned Crush",
+    "page": "Xavier: Love Syndrome",
+    "name": "Xavier: Love Syndrome",
     "featuredCharacter": "Xavier",
-    "icon": "Xavier Planned Crush",
-    "rarity": "4",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-12-31 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Event"
-    ],
-    "sourcePages": [
-      "Purchase in",
-      "Tour Shop"
-    ]
-  },
-  {
-    "page": "Zayne: Stacked Pulses",
-    "name": "Zayne: Stacked Pulses",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Stacked Pulses",
+    "icon": "Xavier Love Syndrome",
     "rarity": "4",
     "stellactrumType": "Ruby",
     "slotType": "Lunar",
-    "talent": "HP",
+    "talent": "ATK",
+    "releaseDate": "2025-01-10 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Promise"
+    ],
+    "sourcePages": [
+      "Promise Season 7",
+      "Promise Seasons 6 & 7 Rerun"
+    ]
+  },
+  {
+    "page": "Sylus: Greedy Heart",
+    "name": "Sylus: Greedy Heart",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Greedy Heart",
+    "rarity": "4",
+    "stellactrumType": "Ruby",
+    "slotType": "Lunar",
+    "talent": "DEF",
     "releaseDate": "2024-12-31 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -3819,14 +3800,14 @@
     ]
   },
   {
-    "page": "Sylus: Greedy Heart",
-    "name": "Sylus: Greedy Heart",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Greedy Heart",
+    "page": "Zayne: Stacked Pulses",
+    "name": "Zayne: Stacked Pulses",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Stacked Pulses",
     "rarity": "4",
     "stellactrumType": "Ruby",
     "slotType": "Lunar",
-    "talent": "DEF",
+    "talent": "HP",
     "releaseDate": "2024-12-31 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -3838,12 +3819,50 @@
     ]
   },
   {
-    "page": "Xavier: Unreturned Traveler",
-    "name": "Xavier: Unreturned Traveler",
+    "page": "Xavier: Planned Crush",
+    "name": "Xavier: Planned Crush",
     "featuredCharacter": "Xavier",
-    "icon": "Xavier Unreturned Traveler",
+    "icon": "Xavier Planned Crush",
     "rarity": "4",
-    "stellactrumType": "Pearl",
+    "stellactrumType": "Amber",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-12-31 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Event"
+    ],
+    "sourcePages": [
+      "Purchase in",
+      "Tour Shop"
+    ]
+  },
+  {
+    "page": "Sylus: Approaching Dusk",
+    "name": "Sylus: Approaching Dusk",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Approaching Dusk",
+    "rarity": "4",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-12-31 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Memory Chest"
+    ],
+    "sourcePages": [
+      "Obtain from",
+      "Fondness Treasure"
+    ]
+  },
+  {
+    "page": "Rafayel: Promised Wildfire",
+    "name": "Rafayel: Promised Wildfire",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Promised Wildfire",
+    "rarity": "4",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2024-12-31 05:00:00",
@@ -3876,52 +3895,33 @@
     ]
   },
   {
-    "page": "Rafayel: Promised Wildfire",
-    "name": "Rafayel: Promised Wildfire",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Promised Wildfire",
-    "rarity": "4",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-12-31 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Memory Chest"
-    ],
-    "sourcePages": [
-      "Obtain from",
-      "Fondness Treasure"
-    ]
-  },
-  {
-    "page": "Sylus: Approaching Dusk",
-    "name": "Sylus: Approaching Dusk",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Approaching Dusk",
-    "rarity": "4",
-    "stellactrumType": "Sapphire",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-12-31 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Memory Chest"
-    ],
-    "sourcePages": [
-      "Obtain from",
-      "Fondness Treasure"
-    ]
-  },
-  {
-    "page": "Xavier: Misty Silhouette",
-    "name": "Xavier: Misty Silhouette",
+    "page": "Xavier: Unreturned Traveler",
+    "name": "Xavier: Unreturned Traveler",
     "featuredCharacter": "Xavier",
-    "icon": "Xavier Misty Silhouette",
-    "rarity": "5",
-    "stellactrumType": "Violet",
+    "icon": "Xavier Unreturned Traveler",
+    "rarity": "4",
+    "stellactrumType": "Pearl",
     "slotType": "Lunar",
     "talent": "HP",
+    "releaseDate": "2024-12-31 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Memory Chest"
+    ],
+    "sourcePages": [
+      "Obtain from",
+      "Fondness Treasure"
+    ]
+  },
+  {
+    "page": "Rafayel: Intertidal Zone",
+    "name": "Rafayel: Intertidal Zone",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Intertidal Zone",
+    "rarity": "5",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "DEF",
     "releaseDate": "2024-12-31 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -3950,14 +3950,14 @@
     ]
   },
   {
-    "page": "Rafayel: Intertidal Zone",
-    "name": "Rafayel: Intertidal Zone",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Intertidal Zone",
+    "page": "Xavier: Misty Silhouette",
+    "name": "Xavier: Misty Silhouette",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Misty Silhouette",
     "rarity": "5",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Violet",
     "slotType": "Lunar",
-    "talent": "DEF",
+    "talent": "HP",
     "releaseDate": "2024-12-31 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -3965,24 +3965,6 @@
     ],
     "sourcePages": [
       "Nightly Rendezvous"
-    ]
-  },
-  {
-    "page": "Xavier: Silvery Polyphony",
-    "name": "Xavier: Silvery Polyphony",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Silvery Polyphony",
-    "rarity": "5",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-12-18 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Silvery Polyphony"
     ]
   },
   {
@@ -4003,6 +3985,24 @@
     "sourcePages": [
       "Heartfelt Gift",
       "Wishing Well"
+    ]
+  },
+  {
+    "page": "Xavier: Silvery Polyphony",
+    "name": "Xavier: Silvery Polyphony",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Silvery Polyphony",
+    "rarity": "5",
+    "stellactrumType": "Ruby",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2024-12-18 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Silvery Polyphony"
     ]
   },
   {
@@ -4147,25 +4147,6 @@
     ]
   },
   {
-    "page": "Rafayel: Scarlet Invitation",
-    "name": "Rafayel: Scarlet Invitation",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Scarlet Invitation",
-    "rarity": "4",
-    "stellactrumType": "Pearl",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-11-12 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Promise"
-    ],
-    "sourcePages": [
-      "Promise Season 6",
-      "Promise Seasons 6 & 7 Rerun"
-    ]
-  },
-  {
     "page": "Sylus: Searing Touch",
     "name": "Sylus: Searing Touch",
     "featuredCharacter": "Sylus",
@@ -4185,32 +4166,33 @@
     ]
   },
   {
-    "page": "Xavier: Floof Attack",
-    "name": "Xavier: Floof Attack",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Floof Attack",
-    "rarity": "5",
-    "stellactrumType": "Emerald",
+    "page": "Rafayel: Scarlet Invitation",
+    "name": "Rafayel: Scarlet Invitation",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Scarlet Invitation",
+    "rarity": "4",
+    "stellactrumType": "Pearl",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2024-11-12 05:00:00",
     "timeReference": "Server Time",
     "sources": [
-      "Limited Wish Pool"
+      "Promise"
     ],
     "sourcePages": [
-      "Yes, Cat Caretaker"
+      "Promise Season 6",
+      "Promise Seasons 6 & 7 Rerun"
     ]
   },
   {
-    "page": "Zayne: Fluffy Treatment",
-    "name": "Zayne: Fluffy Treatment",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Fluffy Treatment",
+    "page": "Sylus: Goodcat Code",
+    "name": "Sylus: Goodcat Code",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Goodcat Code",
     "rarity": "5",
-    "stellactrumType": "Sapphire",
+    "stellactrumType": "Emerald",
     "slotType": "Lunar",
-    "talent": "HP",
+    "talent": "DEF",
     "releaseDate": "2024-11-12 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -4239,14 +4221,32 @@
     ]
   },
   {
-    "page": "Sylus: Goodcat Code",
-    "name": "Sylus: Goodcat Code",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Goodcat Code",
+    "page": "Zayne: Fluffy Treatment",
+    "name": "Zayne: Fluffy Treatment",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Fluffy Treatment",
+    "rarity": "5",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-11-12 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Yes, Cat Caretaker"
+    ]
+  },
+  {
+    "page": "Xavier: Floof Attack",
+    "name": "Xavier: Floof Attack",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Floof Attack",
     "rarity": "5",
     "stellactrumType": "Emerald",
     "slotType": "Lunar",
-    "talent": "DEF",
+    "talent": "HP",
     "releaseDate": "2024-11-12 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -4390,12 +4390,30 @@
     ]
   },
   {
-    "page": "Xavier: Floral Blessing",
-    "name": "Xavier: Floral Blessing",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Floral Blessing",
+    "page": "Sylus: Grassland Romance",
+    "name": "Sylus: Grassland Romance",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Grassland Romance",
     "rarity": "5",
     "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-09-23 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Wander In Wonder"
+    ]
+  },
+  {
+    "page": "Rafayel: Gem Affection",
+    "name": "Rafayel: Gem Affection",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Gem Affection",
+    "rarity": "5",
+    "stellactrumType": "Sapphire",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2024-09-23 05:00:00",
@@ -4426,12 +4444,12 @@
     ]
   },
   {
-    "page": "Rafayel: Gem Affection",
-    "name": "Rafayel: Gem Affection",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Gem Affection",
+    "page": "Xavier: Floral Blessing",
+    "name": "Xavier: Floral Blessing",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Floral Blessing",
     "rarity": "5",
-    "stellactrumType": "Sapphire",
+    "stellactrumType": "Pearl",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2024-09-23 05:00:00",
@@ -4444,30 +4462,12 @@
     ]
   },
   {
-    "page": "Sylus: Grassland Romance",
-    "name": "Sylus: Grassland Romance",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Grassland Romance",
-    "rarity": "5",
-    "stellactrumType": "Pearl",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-09-23 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Wander In Wonder"
-    ]
-  },
-  {
-    "page": "Xavier: Winter's Sun",
-    "name": "Xavier: Winter's Sun",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Winter's Sun",
+    "page": "Zayne: Dream Revisited",
+    "name": "Zayne: Dream Revisited",
+    "featuredCharacter": "Zayne",
+    "icon": "Zayne Dream Revisited",
     "rarity": "4",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2024-09-14 05:00:00",
@@ -4481,12 +4481,12 @@
     ]
   },
   {
-    "page": "Zayne: Dream Revisited",
-    "name": "Zayne: Dream Revisited",
-    "featuredCharacter": "Zayne",
-    "icon": "Zayne Dream Revisited",
+    "page": "Xavier: Winter's Sun",
+    "name": "Xavier: Winter's Sun",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Winter's Sun",
     "rarity": "4",
-    "stellactrumType": "Amber",
+    "stellactrumType": "Emerald",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2024-09-14 05:00:00",
@@ -4575,10 +4575,31 @@
     ]
   },
   {
-    "page": "Xavier: Ardent Threads",
-    "name": "Xavier: Ardent Threads",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Ardent Threads",
+    "page": "Sylus: Taking Control",
+    "name": "Sylus: Taking Control",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Taking Control",
+    "rarity": "3",
+    "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-08-07 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Event",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Purchase in",
+      "Workshop Counter",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Rafayel: Cherished Moment",
+    "name": "Rafayel: Cherished Moment",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Cherished Moment",
     "rarity": "3",
     "stellactrumType": "Amber",
     "slotType": "Lunar",
@@ -4617,10 +4638,10 @@
     ]
   },
   {
-    "page": "Rafayel: Cherished Moment",
-    "name": "Rafayel: Cherished Moment",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Cherished Moment",
+    "page": "Xavier: Ardent Threads",
+    "name": "Xavier: Ardent Threads",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Ardent Threads",
     "rarity": "3",
     "stellactrumType": "Amber",
     "slotType": "Lunar",
@@ -4638,33 +4659,48 @@
     ]
   },
   {
-    "page": "Sylus: Taking Control",
-    "name": "Sylus: Taking Control",
+    "page": "Sylus: Night Of Secrecy",
+    "name": "Sylus: Night Of Secrecy",
     "featuredCharacter": "Sylus",
-    "icon": "Sylus Taking Control",
-    "rarity": "3",
+    "icon": "Sylus Night Of Secrecy",
+    "rarity": "5",
     "stellactrumType": "Pearl",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2024-08-07 05:00:00",
     "timeReference": "Server Time",
     "sources": [
-      "Event",
-      "Galaxy Explorer"
+      "Limited Wish Pool"
     ],
     "sourcePages": [
-      "Purchase in",
-      "Workshop Counter",
-      "Silver Galaxy"
+      "Nightly Rendezvous"
     ]
   },
   {
-    "page": "Xavier: No Restraint",
-    "name": "Xavier: No Restraint",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier No Restraint",
+    "page": "Sylus: Lost Oasis",
+    "name": "Sylus: Lost Oasis",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus Lost Oasis",
     "rarity": "5",
-    "stellactrumType": "Pearl",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-08-07 05:00:00",
+    "timeReference": "Server Time",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Misty Invasion"
+    ]
+  },
+  {
+    "page": "Rafayel: Omnipotent Perception",
+    "name": "Rafayel: Omnipotent Perception",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Omnipotent Perception",
+    "rarity": "5",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2024-08-07 05:00:00",
@@ -4695,57 +4731,21 @@
     ]
   },
   {
-    "page": "Rafayel: Omnipotent Perception",
-    "name": "Rafayel: Omnipotent Perception",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Omnipotent Perception",
-    "rarity": "5",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-08-07 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Misty Invasion"
-    ]
-  },
-  {
-    "page": "Sylus: Lost Oasis",
-    "name": "Sylus: Lost Oasis",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Lost Oasis",
-    "rarity": "5",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-08-07 05:00:00",
-    "timeReference": "Server Time",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Misty Invasion"
-    ]
-  },
-  {
-    "page": "Sylus: Night Of Secrecy",
-    "name": "Sylus: Night Of Secrecy",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus Night Of Secrecy",
+    "page": "Xavier: No Restraint",
+    "name": "Xavier: No Restraint",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier No Restraint",
     "rarity": "5",
     "stellactrumType": "Pearl",
     "slotType": "Lunar",
-    "talent": "HP",
+    "talent": "ATK",
     "releaseDate": "2024-08-07 05:00:00",
     "timeReference": "Server Time",
     "sources": [
       "Limited Wish Pool"
     ],
     "sourcePages": [
-      "Nightly Rendezvous"
+      "Misty Invasion"
     ]
   },
   {
@@ -4895,12 +4895,12 @@
     ]
   },
   {
-    "page": "Rafayel: Tipsy",
-    "name": "Rafayel: Tipsy",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Tipsy",
+    "page": "Sylus: No Way Out",
+    "name": "Sylus: No Way Out",
+    "featuredCharacter": "Sylus",
+    "icon": "Sylus No Way Out",
     "rarity": "4",
-    "stellactrumType": "Ruby",
+    "stellactrumType": "Emerald",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2024-07-15 12:00:00",
@@ -4914,12 +4914,12 @@
     ]
   },
   {
-    "page": "Sylus: No Way Out",
-    "name": "Sylus: No Way Out",
-    "featuredCharacter": "Sylus",
-    "icon": "Sylus No Way Out",
+    "page": "Rafayel: Tipsy",
+    "name": "Rafayel: Tipsy",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Tipsy",
     "rarity": "4",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2024-07-15 12:00:00",
@@ -5207,14 +5207,14 @@
     ]
   },
   {
-    "page": "Xavier: 21 Days",
-    "name": "Xavier: 21 Days",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier 21 Days",
+    "page": "Rafayel: Floral Promise",
+    "name": "Rafayel: Floral Promise",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Floral Promise",
     "rarity": "5",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Violet",
     "slotType": "Lunar",
-    "talent": "DEF",
+    "talent": "HP",
     "releaseDate": "2024-06-25 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -5243,14 +5243,14 @@
     ]
   },
   {
-    "page": "Rafayel: Floral Promise",
-    "name": "Rafayel: Floral Promise",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Floral Promise",
+    "page": "Xavier: 21 Days",
+    "name": "Xavier: 21 Days",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier 21 Days",
     "rarity": "5",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Emerald",
     "slotType": "Lunar",
-    "talent": "HP",
+    "talent": "DEF",
     "releaseDate": "2024-06-25 05:00:00",
     "timeReference": "Server Time",
     "sources": [
@@ -5718,12 +5718,12 @@
     ]
   },
   {
-    "page": "Xavier: Romantic Afternoon",
-    "name": "Xavier: Romantic Afternoon",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Romantic Afternoon",
+    "page": "Rafayel: Whispers",
+    "name": "Rafayel: Whispers",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Whispers",
     "rarity": "5",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Violet",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2024-03-11 05:00:00",
@@ -5754,12 +5754,12 @@
     ]
   },
   {
-    "page": "Rafayel: Whispers",
-    "name": "Rafayel: Whispers",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Whispers",
+    "page": "Xavier: Romantic Afternoon",
+    "name": "Xavier: Romantic Afternoon",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Romantic Afternoon",
     "rarity": "5",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Emerald",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2024-03-11 05:00:00",
@@ -5811,12 +5811,12 @@
     ]
   },
   {
-    "page": "Xavier: Starry Witness",
-    "name": "Xavier: Starry Witness",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Starry Witness",
+    "page": "Rafayel: Fiery Undercurrents",
+    "name": "Rafayel: Fiery Undercurrents",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Fiery Undercurrents",
     "rarity": "4",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Violet",
     "slotType": "Solar",
     "talent": "ATK",
     "releaseDate": "2024-02-21 05:00:00",
@@ -5847,12 +5847,12 @@
     ]
   },
   {
-    "page": "Rafayel: Fiery Undercurrents",
-    "name": "Rafayel: Fiery Undercurrents",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Fiery Undercurrents",
+    "page": "Xavier: Starry Witness",
+    "name": "Xavier: Starry Witness",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Starry Witness",
     "rarity": "4",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Emerald",
     "slotType": "Solar",
     "talent": "ATK",
     "releaseDate": "2024-02-21 05:00:00",
@@ -5901,12 +5901,12 @@
     ]
   },
   {
-    "page": "Xavier: Tender Night",
-    "name": "Xavier: Tender Night",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Tender Night",
+    "page": "Rafayel: Tipsy Invitation",
+    "name": "Rafayel: Tipsy Invitation",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Tipsy Invitation",
     "rarity": "5",
-    "stellactrumType": "Amber",
+    "stellactrumType": "Pearl",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2024-02-05 05:00:00",
@@ -5937,12 +5937,12 @@
     ]
   },
   {
-    "page": "Rafayel: Tipsy Invitation",
-    "name": "Rafayel: Tipsy Invitation",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Tipsy Invitation",
+    "page": "Xavier: Tender Night",
+    "name": "Xavier: Tender Night",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Tender Night",
     "rarity": "5",
-    "stellactrumType": "Pearl",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2024-02-05 05:00:00",
@@ -5973,31 +5973,10 @@
     ]
   },
   {
-    "page": "Xavier: The Rain",
-    "name": "Xavier: The Rain",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier The Rain",
-    "rarity": "3",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Xavier: Reflection",
-    "name": "Xavier: Reflection",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Reflection",
+    "page": "Rafayel: Whatcha Doing",
+    "name": "Rafayel: Whatcha Doing",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Whatcha Doing",
     "rarity": "3",
     "stellactrumType": "Sapphire",
     "slotType": "Lunar",
@@ -6015,75 +5994,12 @@
     ]
   },
   {
-    "page": "Xavier: Recall",
-    "name": "Xavier: Recall",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Recall",
+    "page": "Rafayel: Trump Card",
+    "name": "Rafayel: Trump Card",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Trump Card",
     "rarity": "3",
     "stellactrumType": "Violet",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Xavier: Nestle",
-    "name": "Xavier: Nestle",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Nestle",
-    "rarity": "3",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Xavier: Listen",
-    "name": "Xavier: Listen",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Listen",
-    "rarity": "3",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Xavier: Holding Hands",
-    "name": "Xavier: Holding Hands",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Holding Hands",
-    "rarity": "3",
-    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2024-01-18 09:00:00",
@@ -6099,33 +6015,12 @@
     ]
   },
   {
-    "page": "Xavier: Heart-to-Heart",
-    "name": "Xavier: Heart-to-Heart",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Heart-to-Heart",
+    "page": "Rafayel: Troubled",
+    "name": "Rafayel: Troubled",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Troubled",
     "rarity": "3",
-    "stellactrumType": "Sapphire",
-    "slotType": "Solar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Xavier: Guardian",
-    "name": "Xavier: Guardian",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Guardian",
-    "rarity": "3",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Pearl",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2024-01-18 09:00:00",
@@ -6141,13 +6036,13 @@
     ]
   },
   {
-    "page": "Xavier: Good Morning",
-    "name": "Xavier: Good Morning",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Good Morning",
+    "page": "Rafayel: Thinking",
+    "name": "Rafayel: Thinking",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Thinking",
     "rarity": "3",
-    "stellactrumType": "Violet",
-    "slotType": "Solar",
+    "stellactrumType": "Amber",
+    "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2024-01-18 09:00:00",
     "timeReference": "UTC+8",
@@ -6162,31 +6057,10 @@
     ]
   },
   {
-    "page": "Xavier: Gaze",
-    "name": "Xavier: Gaze",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Gaze",
-    "rarity": "3",
-    "stellactrumType": "Pearl",
-    "slotType": "Solar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Xavier: Energy Drink",
-    "name": "Xavier: Energy Drink",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Energy Drink",
+    "page": "Rafayel: Take Care Of Me",
+    "name": "Rafayel: Take Care Of Me",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Take Care Of Me",
     "rarity": "3",
     "stellactrumType": "Sapphire",
     "slotType": "Lunar",
@@ -6204,10 +6078,31 @@
     ]
   },
   {
-    "page": "Xavier: Combat Ready",
-    "name": "Xavier: Combat Ready",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Combat Ready",
+    "page": "Rafayel: Social Occasion",
+    "name": "Rafayel: Social Occasion",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Social Occasion",
+    "rarity": "3",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Rafayel: Secret",
+    "name": "Rafayel: Secret",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Secret",
     "rarity": "3",
     "stellactrumType": "Pearl",
     "slotType": "Lunar",
@@ -6225,12 +6120,75 @@
     ]
   },
   {
-    "page": "Xavier: Calls",
-    "name": "Xavier: Calls",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Calls",
+    "page": "Rafayel: Quick Sketch",
+    "name": "Rafayel: Quick Sketch",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Quick Sketch",
     "rarity": "3",
-    "stellactrumType": "Pearl",
+    "stellactrumType": "Ruby",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Rafayel: Perfect Smile",
+    "name": "Rafayel: Perfect Smile",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Perfect Smile",
+    "rarity": "3",
+    "stellactrumType": "Emerald",
+    "slotType": "Solar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Rafayel: Not Angry",
+    "name": "Rafayel: Not Angry",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Not Angry",
+    "rarity": "3",
+    "stellactrumType": "Sapphire",
+    "slotType": "Solar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Rafayel: Left On Read",
+    "name": "Rafayel: Left On Read",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Left On Read",
+    "rarity": "3",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2024-01-18 09:00:00",
@@ -6246,10 +6204,10 @@
     ]
   },
   {
-    "page": "Xavier: Blade",
-    "name": "Xavier: Blade",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Blade",
+    "page": "Rafayel: Lame Party",
+    "name": "Rafayel: Lame Party",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Lame Party",
     "rarity": "3",
     "stellactrumType": "Ruby",
     "slotType": "Solar",
@@ -6267,14 +6225,14 @@
     ]
   },
   {
-    "page": "Xavier: Bad Idea",
-    "name": "Xavier: Bad Idea",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Bad Idea",
+    "page": "Rafayel: Invitation",
+    "name": "Rafayel: Invitation",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Invitation",
     "rarity": "3",
     "stellactrumType": "Violet",
-    "slotType": "Lunar",
-    "talent": "ATK",
+    "slotType": "Solar",
+    "talent": "HP",
     "releaseDate": "2024-01-18 09:00:00",
     "timeReference": "UTC+8",
     "sources": [
@@ -6288,10 +6246,10 @@
     ]
   },
   {
-    "page": "Xavier: Apple Of My Eye",
-    "name": "Xavier: Apple Of My Eye",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Apple Of My Eye",
+    "page": "Rafayel: Inspiration Search",
+    "name": "Rafayel: Inspiration Search",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Inspiration Search",
     "rarity": "3",
     "stellactrumType": "Amber",
     "slotType": "Solar",
@@ -6309,12 +6267,12 @@
     ]
   },
   {
-    "page": "Xavier: About To Hit The Ball",
-    "name": "Xavier: About To Hit The Ball",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier About To Hit The Ball",
+    "page": "Rafayel: In Your Eyes",
+    "name": "Rafayel: In Your Eyes",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel In Your Eyes",
     "rarity": "3",
-    "stellactrumType": "Amber",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2024-01-18 09:00:00",
@@ -6330,14 +6288,56 @@
     ]
   },
   {
-    "page": "Xavier: A Break",
-    "name": "Xavier: A Break",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier A Break",
+    "page": "Rafayel: Do Not Disturb",
+    "name": "Rafayel: Do Not Disturb",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Do Not Disturb",
     "rarity": "3",
     "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Rafayel: Come With Me",
+    "name": "Rafayel: Come With Me",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Come With Me",
+    "rarity": "3",
+    "stellactrumType": "Pearl",
     "slotType": "Solar",
-    "talent": "ATK",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Rafayel: Backlight",
+    "name": "Rafayel: Backlight",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Backlight",
+    "rarity": "3",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "DEF",
     "releaseDate": "2024-01-18 09:00:00",
     "timeReference": "UTC+8",
     "sources": [
@@ -6729,390 +6729,409 @@
     ]
   },
   {
-    "page": "Rafayel: Whatcha Doing",
-    "name": "Rafayel: Whatcha Doing",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Whatcha Doing",
-    "rarity": "3",
-    "stellactrumType": "Sapphire",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Trump Card",
-    "name": "Rafayel: Trump Card",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Trump Card",
-    "rarity": "3",
-    "stellactrumType": "Violet",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Troubled",
-    "name": "Rafayel: Troubled",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Troubled",
-    "rarity": "3",
-    "stellactrumType": "Pearl",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Thinking",
-    "name": "Rafayel: Thinking",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Thinking",
-    "rarity": "3",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Take Care Of Me",
-    "name": "Rafayel: Take Care Of Me",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Take Care Of Me",
-    "rarity": "3",
-    "stellactrumType": "Sapphire",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Social Occasion",
-    "name": "Rafayel: Social Occasion",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Social Occasion",
-    "rarity": "3",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Secret",
-    "name": "Rafayel: Secret",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Secret",
-    "rarity": "3",
-    "stellactrumType": "Pearl",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Quick Sketch",
-    "name": "Rafayel: Quick Sketch",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Quick Sketch",
-    "rarity": "3",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Perfect Smile",
-    "name": "Rafayel: Perfect Smile",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Perfect Smile",
-    "rarity": "3",
-    "stellactrumType": "Emerald",
-    "slotType": "Solar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Not Angry",
-    "name": "Rafayel: Not Angry",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Not Angry",
-    "rarity": "3",
-    "stellactrumType": "Sapphire",
-    "slotType": "Solar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Left On Read",
-    "name": "Rafayel: Left On Read",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Left On Read",
-    "rarity": "3",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Lame Party",
-    "name": "Rafayel: Lame Party",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Lame Party",
-    "rarity": "3",
-    "stellactrumType": "Ruby",
-    "slotType": "Solar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Invitation",
-    "name": "Rafayel: Invitation",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Invitation",
-    "rarity": "3",
-    "stellactrumType": "Violet",
-    "slotType": "Solar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Inspiration Search",
-    "name": "Rafayel: Inspiration Search",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Inspiration Search",
-    "rarity": "3",
-    "stellactrumType": "Amber",
-    "slotType": "Solar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: In Your Eyes",
-    "name": "Rafayel: In Your Eyes",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel In Your Eyes",
-    "rarity": "3",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Do Not Disturb",
-    "name": "Rafayel: Do Not Disturb",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Do Not Disturb",
-    "rarity": "3",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Come With Me",
-    "name": "Rafayel: Come With Me",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Come With Me",
-    "rarity": "3",
-    "stellactrumType": "Pearl",
-    "slotType": "Solar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Rafayel: Backlight",
-    "name": "Rafayel: Backlight",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Backlight",
-    "rarity": "3",
-    "stellactrumType": "Violet",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Wish Pools",
-      "Silver Galaxy"
-    ]
-  },
-  {
-    "page": "Xavier: Kind Words",
-    "name": "Xavier: Kind Words",
+    "page": "Xavier: The Rain",
+    "name": "Xavier: The Rain",
     "featuredCharacter": "Xavier",
-    "icon": "Xavier Kind Words",
-    "rarity": "4",
+    "icon": "Xavier The Rain",
+    "rarity": "3",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Reflection",
+    "name": "Xavier: Reflection",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Reflection",
+    "rarity": "3",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Recall",
+    "name": "Xavier: Recall",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Recall",
+    "rarity": "3",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Nestle",
+    "name": "Xavier: Nestle",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Nestle",
+    "rarity": "3",
+    "stellactrumType": "Amber",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Listen",
+    "name": "Xavier: Listen",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Listen",
+    "rarity": "3",
     "stellactrumType": "Ruby",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Holding Hands",
+    "name": "Xavier: Holding Hands",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Holding Hands",
+    "rarity": "3",
+    "stellactrumType": "Ruby",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Heart-to-Heart",
+    "name": "Xavier: Heart-to-Heart",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Heart-to-Heart",
+    "rarity": "3",
+    "stellactrumType": "Sapphire",
+    "slotType": "Solar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Guardian",
+    "name": "Xavier: Guardian",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Guardian",
+    "rarity": "3",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Good Morning",
+    "name": "Xavier: Good Morning",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Good Morning",
+    "rarity": "3",
+    "stellactrumType": "Violet",
+    "slotType": "Solar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Gaze",
+    "name": "Xavier: Gaze",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Gaze",
+    "rarity": "3",
+    "stellactrumType": "Pearl",
+    "slotType": "Solar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Energy Drink",
+    "name": "Xavier: Energy Drink",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Energy Drink",
+    "rarity": "3",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Combat Ready",
+    "name": "Xavier: Combat Ready",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Combat Ready",
+    "rarity": "3",
+    "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Calls",
+    "name": "Xavier: Calls",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Calls",
+    "rarity": "3",
+    "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Blade",
+    "name": "Xavier: Blade",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Blade",
+    "rarity": "3",
+    "stellactrumType": "Ruby",
+    "slotType": "Solar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Bad Idea",
+    "name": "Xavier: Bad Idea",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Bad Idea",
+    "rarity": "3",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: Apple Of My Eye",
+    "name": "Xavier: Apple Of My Eye",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Apple Of My Eye",
+    "rarity": "3",
+    "stellactrumType": "Amber",
+    "slotType": "Solar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: About To Hit The Ball",
+    "name": "Xavier: About To Hit The Ball",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier About To Hit The Ball",
+    "rarity": "3",
+    "stellactrumType": "Amber",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Xavier: A Break",
+    "name": "Xavier: A Break",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier A Break",
+    "rarity": "3",
+    "stellactrumType": "Emerald",
+    "slotType": "Solar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Wish Pools",
+      "Silver Galaxy"
+    ]
+  },
+  {
+    "page": "Rafayel: Homecoming Sonata",
+    "name": "Rafayel: Homecoming Sonata",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Homecoming Sonata",
+    "rarity": "4",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Promise"
+    ],
+    "sourcePages": [
+      "Promise Season 1",
+      "Promise Seasons 1, 2 & 3 Rerun"
+    ]
+  },
+  {
+    "page": "Rafayel: Oceanic Nightfall",
+    "name": "Rafayel: Oceanic Nightfall",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Oceanic Nightfall",
+    "rarity": "4",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2024-01-18 09:00:00",
@@ -7143,12 +7162,12 @@
     ]
   },
   {
-    "page": "Rafayel: Oceanic Nightfall",
-    "name": "Rafayel: Oceanic Nightfall",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Oceanic Nightfall",
+    "page": "Xavier: Kind Words",
+    "name": "Xavier: Kind Words",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Kind Words",
     "rarity": "4",
-    "stellactrumType": "Amber",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2024-01-18 09:00:00",
@@ -7161,10 +7180,10 @@
     ]
   },
   {
-    "page": "Xavier: Warm Wishes",
-    "name": "Xavier: Warm Wishes",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Warm Wishes",
+    "page": "Rafayel: Myths",
+    "name": "Rafayel: Myths",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Myths",
     "rarity": "4",
     "stellactrumType": "Pearl",
     "slotType": "Lunar",
@@ -7175,6 +7194,31 @@
       "Permanent Wish Pool",
       "Limited Wish Pool",
       "Galaxy Explorer",
+      "Wishing Well",
+      "Event"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well",
+      "7 Days Art Cruise"
+    ]
+  },
+  {
+    "page": "Rafayel: When Light Falls",
+    "name": "Rafayel: When Light Falls",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel When Light Falls",
+    "rarity": "4",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
       "Wishing Well"
     ],
     "sourcePages": [
@@ -7184,12 +7228,12 @@
     ]
   },
   {
-    "page": "Xavier: Starry Sound",
-    "name": "Xavier: Starry Sound",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Starry Sound",
+    "page": "Rafayel: Whalefall Lament",
+    "name": "Rafayel: Whalefall Lament",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Whalefall Lament",
     "rarity": "4",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2024-01-18 09:00:00",
@@ -7207,10 +7251,142 @@
     ]
   },
   {
-    "page": "Xavier: Spring Letter",
-    "name": "Xavier: Spring Letter",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Spring Letter",
+    "page": "Rafayel: Scorching Rain",
+    "name": "Rafayel: Scorching Rain",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Scorching Rain",
+    "rarity": "4",
+    "stellactrumType": "Amber",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Rafayel: Rainbow Strokes",
+    "name": "Rafayel: Rainbow Strokes",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Rainbow Strokes",
+    "rarity": "4",
+    "stellactrumType": "Pearl",
+    "slotType": "Solar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer"
+    ],
+    "memoryPair": "DT"
+  },
+  {
+    "page": "Rafayel: Radiant Heart",
+    "name": "Rafayel: Radiant Heart",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Radiant Heart",
+    "rarity": "4",
+    "stellactrumType": "Violet",
+    "slotType": "Solar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer"
+    ],
+    "memoryPair": "RD"
+  },
+  {
+    "page": "Rafayel: Radiant Halo",
+    "name": "Rafayel: Radiant Halo",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Radiant Halo",
+    "rarity": "4",
+    "stellactrumType": "Violet",
+    "slotType": "Solar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer"
+    ],
+    "memoryPair": "RD"
+  },
+  {
+    "page": "Rafayel: Oceanside Exchange",
+    "name": "Rafayel: Oceanside Exchange",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Oceanside Exchange",
+    "rarity": "4",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Rafayel: Ocean At Night",
+    "name": "Rafayel: Ocean At Night",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Ocean At Night",
+    "rarity": "4",
+    "stellactrumType": "Amber",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Rafayel: Journey Seeker",
+    "name": "Rafayel: Journey Seeker",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Journey Seeker",
     "rarity": "4",
     "stellactrumType": "Sapphire",
     "slotType": "Lunar",
@@ -7230,54 +7406,12 @@
     ]
   },
   {
-    "page": "Xavier: Shining Traces",
-    "name": "Xavier: Shining Traces",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Shining Traces",
+    "page": "Rafayel: Ivory Nightfall",
+    "name": "Rafayel: Ivory Nightfall",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Ivory Nightfall",
     "rarity": "4",
-    "stellactrumType": "Amber",
-    "slotType": "Solar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer"
-    ],
-    "memoryPair": "SN"
-  },
-  {
-    "page": "Xavier: Shining Light",
-    "name": "Xavier: Shining Light",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Shining Light",
-    "rarity": "4",
-    "stellactrumType": "Amber",
-    "slotType": "Solar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer"
-    ],
-    "memoryPair": "SN"
-  },
-  {
-    "page": "Xavier: Shimmering Sunlight",
-    "name": "Xavier: Shimmering Sunlight",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Shimmering Sunlight",
-    "rarity": "4",
-    "stellactrumType": "Ruby",
+    "stellactrumType": "Violet",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2024-01-18 09:00:00",
@@ -7295,188 +7429,10 @@
     ]
   },
   {
-    "page": "Xavier: Perfect Sunset",
-    "name": "Xavier: Perfect Sunset",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Perfect Sunset",
-    "rarity": "4",
-    "stellactrumType": "Sapphire",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Xavier: Moment's Respite",
-    "name": "Xavier: Moment's Respite",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Moment's Respite",
-    "rarity": "4",
-    "stellactrumType": "Emerald",
-    "slotType": "Solar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer"
-    ],
-    "memoryPair": "LS"
-  },
-  {
-    "page": "Xavier: Heartfelt Guide",
-    "name": "Xavier: Heartfelt Guide",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Heartfelt Guide",
-    "rarity": "4",
-    "stellactrumType": "Ruby",
-    "slotType": "Solar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer"
-    ],
-    "memoryPair": "HC"
-  },
-  {
-    "page": "Xavier: Heartfelt Code",
-    "name": "Xavier: Heartfelt Code",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Heartfelt Code",
-    "rarity": "4",
-    "stellactrumType": "Ruby",
-    "slotType": "Solar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer"
-    ],
-    "memoryPair": "HC"
-  },
-  {
-    "page": "Xavier: Garden Of Secrets",
-    "name": "Xavier: Garden Of Secrets",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Garden Of Secrets",
-    "rarity": "4",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Xavier: Galactic Harmony",
-    "name": "Xavier: Galactic Harmony",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Galactic Harmony",
-    "rarity": "4",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Xavier: Enlightenment",
-    "name": "Xavier: Enlightenment",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Enlightenment",
-    "rarity": "4",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Xavier: Dreams Within Reach",
-    "name": "Xavier: Dreams Within Reach",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Dreams Within Reach",
-    "rarity": "4",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Xavier: Dreaming",
-    "name": "Xavier: Dreaming",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Dreaming",
+    "page": "Rafayel: Hidden Shadow",
+    "name": "Rafayel: Hidden Shadow",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Hidden Shadow",
     "rarity": "4",
     "stellactrumType": "Violet",
     "slotType": "Lunar",
@@ -7496,10 +7452,98 @@
     ]
   },
   {
-    "page": "Xavier: Dawn To Dusk",
-    "name": "Xavier: Dawn To Dusk",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Dawn To Dusk",
+    "page": "Rafayel: Heartfelt Moment",
+    "name": "Rafayel: Heartfelt Moment",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Heartfelt Moment",
+    "rarity": "4",
+    "stellactrumType": "Amber",
+    "slotType": "Solar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer"
+    ],
+    "memoryPair": "HC"
+  },
+  {
+    "page": "Rafayel: Heartfelt Game",
+    "name": "Rafayel: Heartfelt Game",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Heartfelt Game",
+    "rarity": "4",
+    "stellactrumType": "Amber",
+    "slotType": "Solar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer"
+    ],
+    "memoryPair": "HC"
+  },
+  {
+    "page": "Rafayel: Fragrant Dream",
+    "name": "Rafayel: Fragrant Dream",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Fragrant Dream",
+    "rarity": "4",
+    "stellactrumType": "Sapphire",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Rafayel: Flowery Words",
+    "name": "Rafayel: Flowery Words",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Flowery Words",
+    "rarity": "4",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Rafayel: Entwined",
+    "name": "Rafayel: Entwined",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Entwined",
     "rarity": "4",
     "stellactrumType": "Pearl",
     "slotType": "Lunar",
@@ -7519,37 +7563,14 @@
     ]
   },
   {
-    "page": "Xavier: Close Feelings",
-    "name": "Xavier: Close Feelings",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Close Feelings",
+    "page": "Rafayel: Daybreak's Touch",
+    "name": "Rafayel: Daybreak's Touch",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Daybreak's Touch",
     "rarity": "4",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Xavier: An Appointment",
-    "name": "Xavier: An Appointment",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier An Appointment",
-    "rarity": "4",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Pearl",
     "slotType": "Solar",
-    "talent": "ATK",
+    "talent": "DEF",
     "releaseDate": "2024-01-18 09:00:00",
     "timeReference": "UTC+8",
     "sources": [
@@ -7560,40 +7581,40 @@
       "Xspace Echo",
       "Galaxy Explorer"
     ],
-    "memoryPair": "LS"
+    "memoryPair": "DT"
   },
   {
-    "page": "Xavier: A Day Of Snow",
-    "name": "Xavier: A Day Of Snow",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier A Day Of Snow",
+    "page": "Rafayel: Dangerously Close",
+    "name": "Rafayel: Dangerously Close",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Dangerously Close",
     "rarity": "4",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Xavier: A Captured Moment",
-    "name": "Xavier: A Captured Moment",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier A Captured Moment",
-    "rarity": "4",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Pearl",
     "slotType": "Lunar",
     "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Rafayel: Afternoon Arclight",
+    "name": "Rafayel: Afternoon Arclight",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Afternoon Arclight",
+    "rarity": "4",
+    "stellactrumType": "Ruby",
+    "slotType": "Lunar",
+    "talent": "HP",
     "releaseDate": "2024-01-18 09:00:00",
     "timeReference": "UTC+8",
     "sources": [
@@ -8057,144 +8078,12 @@
     ]
   },
   {
-    "page": "Rafayel: When Light Falls",
-    "name": "Rafayel: When Light Falls",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel When Light Falls",
-    "rarity": "4",
-    "stellactrumType": "Violet",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Rafayel: Whalefall Lament",
-    "name": "Rafayel: Whalefall Lament",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Whalefall Lament",
-    "rarity": "4",
-    "stellactrumType": "Ruby",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Rafayel: Scorching Rain",
-    "name": "Rafayel: Scorching Rain",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Scorching Rain",
-    "rarity": "4",
-    "stellactrumType": "Amber",
-    "slotType": "Lunar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Rafayel: Rainbow Strokes",
-    "name": "Rafayel: Rainbow Strokes",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Rainbow Strokes",
+    "page": "Xavier: Warm Wishes",
+    "name": "Xavier: Warm Wishes",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Warm Wishes",
     "rarity": "4",
     "stellactrumType": "Pearl",
-    "slotType": "Solar",
-    "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer"
-    ],
-    "memoryPair": "DT"
-  },
-  {
-    "page": "Rafayel: Radiant Heart",
-    "name": "Rafayel: Radiant Heart",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Radiant Heart",
-    "rarity": "4",
-    "stellactrumType": "Violet",
-    "slotType": "Solar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer"
-    ],
-    "memoryPair": "RD"
-  },
-  {
-    "page": "Rafayel: Radiant Halo",
-    "name": "Rafayel: Radiant Halo",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Radiant Halo",
-    "rarity": "4",
-    "stellactrumType": "Violet",
-    "slotType": "Solar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer"
-    ],
-    "memoryPair": "RD"
-  },
-  {
-    "page": "Rafayel: Oceanside Exchange",
-    "name": "Rafayel: Oceanside Exchange",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Oceanside Exchange",
-    "rarity": "4",
-    "stellactrumType": "Emerald",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2024-01-18 09:00:00",
@@ -8212,12 +8101,12 @@
     ]
   },
   {
-    "page": "Rafayel: Ocean At Night",
-    "name": "Rafayel: Ocean At Night",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Ocean At Night",
+    "page": "Xavier: Starry Sound",
+    "name": "Xavier: Starry Sound",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Starry Sound",
     "rarity": "4",
-    "stellactrumType": "Amber",
+    "stellactrumType": "Violet",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2024-01-18 09:00:00",
@@ -8235,10 +8124,10 @@
     ]
   },
   {
-    "page": "Rafayel: Journey Seeker",
-    "name": "Rafayel: Journey Seeker",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Journey Seeker",
+    "page": "Xavier: Spring Letter",
+    "name": "Xavier: Spring Letter",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Spring Letter",
     "rarity": "4",
     "stellactrumType": "Sapphire",
     "slotType": "Lunar",
@@ -8258,12 +8147,54 @@
     ]
   },
   {
-    "page": "Rafayel: Ivory Nightfall",
-    "name": "Rafayel: Ivory Nightfall",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Ivory Nightfall",
+    "page": "Xavier: Shining Traces",
+    "name": "Xavier: Shining Traces",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Shining Traces",
     "rarity": "4",
-    "stellactrumType": "Violet",
+    "stellactrumType": "Amber",
+    "slotType": "Solar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer"
+    ],
+    "memoryPair": "SN"
+  },
+  {
+    "page": "Xavier: Shining Light",
+    "name": "Xavier: Shining Light",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Shining Light",
+    "rarity": "4",
+    "stellactrumType": "Amber",
+    "slotType": "Solar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer"
+    ],
+    "memoryPair": "SN"
+  },
+  {
+    "page": "Xavier: Shimmering Sunlight",
+    "name": "Xavier: Shimmering Sunlight",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Shimmering Sunlight",
+    "rarity": "4",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2024-01-18 09:00:00",
@@ -8281,75 +8212,10 @@
     ]
   },
   {
-    "page": "Rafayel: Hidden Shadow",
-    "name": "Rafayel: Hidden Shadow",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Hidden Shadow",
-    "rarity": "4",
-    "stellactrumType": "Violet",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Rafayel: Heartfelt Moment",
-    "name": "Rafayel: Heartfelt Moment",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Heartfelt Moment",
-    "rarity": "4",
-    "stellactrumType": "Amber",
-    "slotType": "Solar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer"
-    ],
-    "memoryPair": "HC"
-  },
-  {
-    "page": "Rafayel: Heartfelt Game",
-    "name": "Rafayel: Heartfelt Game",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Heartfelt Game",
-    "rarity": "4",
-    "stellactrumType": "Amber",
-    "slotType": "Solar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Galaxy Explorer"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer"
-    ],
-    "memoryPair": "HC"
-  },
-  {
-    "page": "Rafayel: Fragrant Dream",
-    "name": "Rafayel: Fragrant Dream",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Fragrant Dream",
+    "page": "Xavier: Perfect Sunset",
+    "name": "Xavier: Perfect Sunset",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Perfect Sunset",
     "rarity": "4",
     "stellactrumType": "Sapphire",
     "slotType": "Lunar",
@@ -8369,60 +8235,14 @@
     ]
   },
   {
-    "page": "Rafayel: Flowery Words",
-    "name": "Rafayel: Flowery Words",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Flowery Words",
+    "page": "Xavier: Moment's Respite",
+    "name": "Xavier: Moment's Respite",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Moment's Respite",
     "rarity": "4",
     "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Rafayel: Entwined",
-    "name": "Rafayel: Entwined",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Entwined",
-    "rarity": "4",
-    "stellactrumType": "Pearl",
-    "slotType": "Lunar",
-    "talent": "HP",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Limited Wish Pool",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Galaxy Explorer",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Rafayel: Daybreak's Touch",
-    "name": "Rafayel: Daybreak's Touch",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Daybreak's Touch",
-    "rarity": "4",
-    "stellactrumType": "Pearl",
     "slotType": "Solar",
-    "talent": "DEF",
+    "talent": "ATK",
     "releaseDate": "2024-01-18 09:00:00",
     "timeReference": "UTC+8",
     "sources": [
@@ -8433,15 +8253,80 @@
       "Xspace Echo",
       "Galaxy Explorer"
     ],
-    "memoryPair": "DT"
+    "memoryPair": "LS"
   },
   {
-    "page": "Rafayel: Dangerously Close",
-    "name": "Rafayel: Dangerously Close",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Dangerously Close",
+    "page": "Xavier: Heartfelt Guide",
+    "name": "Xavier: Heartfelt Guide",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Heartfelt Guide",
     "rarity": "4",
-    "stellactrumType": "Pearl",
+    "stellactrumType": "Ruby",
+    "slotType": "Solar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer"
+    ],
+    "memoryPair": "HC"
+  },
+  {
+    "page": "Xavier: Heartfelt Code",
+    "name": "Xavier: Heartfelt Code",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Heartfelt Code",
+    "rarity": "4",
+    "stellactrumType": "Ruby",
+    "slotType": "Solar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer"
+    ],
+    "memoryPair": "HC"
+  },
+  {
+    "page": "Xavier: Garden Of Secrets",
+    "name": "Xavier: Garden Of Secrets",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Garden Of Secrets",
+    "rarity": "4",
+    "stellactrumType": "Amber",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Xavier: Galactic Harmony",
+    "name": "Xavier: Galactic Harmony",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Galactic Harmony",
+    "rarity": "4",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2024-01-18 09:00:00",
@@ -8459,12 +8344,12 @@
     ]
   },
   {
-    "page": "Rafayel: Afternoon Arclight",
-    "name": "Rafayel: Afternoon Arclight",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Afternoon Arclight",
+    "page": "Xavier: Enlightenment",
+    "name": "Xavier: Enlightenment",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Enlightenment",
     "rarity": "4",
-    "stellactrumType": "Ruby",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2024-01-18 09:00:00",
@@ -8482,31 +8367,81 @@
     ]
   },
   {
-    "page": "Rafayel: Homecoming Sonata",
-    "name": "Rafayel: Homecoming Sonata",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Homecoming Sonata",
+    "page": "Xavier: Dreams Within Reach",
+    "name": "Xavier: Dreams Within Reach",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Dreams Within Reach",
     "rarity": "4",
-    "stellactrumType": "Emerald",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2024-01-18 09:00:00",
     "timeReference": "UTC+8",
     "sources": [
-      "Promise"
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
     ],
     "sourcePages": [
-      "Promise Season 1",
-      "Promise Seasons 1, 2 & 3 Rerun"
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
     ]
   },
   {
-    "page": "Rafayel: Myths",
-    "name": "Rafayel: Myths",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Myths",
+    "page": "Xavier: Dreaming",
+    "name": "Xavier: Dreaming",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Dreaming",
+    "rarity": "4",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Xavier: Dawn To Dusk",
+    "name": "Xavier: Dawn To Dusk",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Dawn To Dusk",
     "rarity": "4",
     "stellactrumType": "Pearl",
+    "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Xavier: Close Feelings",
+    "name": "Xavier: Close Feelings",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Close Feelings",
+    "rarity": "4",
+    "stellactrumType": "Emerald",
     "slotType": "Lunar",
     "talent": "ATK",
     "releaseDate": "2024-01-18 09:00:00",
@@ -8515,24 +8450,111 @@
       "Permanent Wish Pool",
       "Limited Wish Pool",
       "Galaxy Explorer",
-      "Wishing Well",
-      "Event"
+      "Wishing Well"
     ],
     "sourcePages": [
       "Xspace Echo",
       "Galaxy Explorer",
-      "Wishing Well",
-      "7 Days Art Cruise"
+      "Wishing Well"
     ]
   },
   {
-    "page": "Xavier: Heartstring Symphony",
-    "name": "Xavier: Heartstring Symphony",
+    "page": "Xavier: An Appointment",
+    "name": "Xavier: An Appointment",
     "featuredCharacter": "Xavier",
-    "icon": "Xavier Heartstring Symphony",
-    "rarity": "5",
-    "stellactrumType": "Amber",
+    "icon": "Xavier An Appointment",
+    "rarity": "4",
+    "stellactrumType": "Emerald",
+    "slotType": "Solar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Galaxy Explorer"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer"
+    ],
+    "memoryPair": "LS"
+  },
+  {
+    "page": "Xavier: A Day Of Snow",
+    "name": "Xavier: A Day Of Snow",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier A Day Of Snow",
+    "rarity": "4",
+    "stellactrumType": "Emerald",
     "slotType": "Lunar",
+    "talent": "HP",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Xavier: A Captured Moment",
+    "name": "Xavier: A Captured Moment",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier A Captured Moment",
+    "rarity": "4",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "DEF",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Limited Wish Pool",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Galaxy Explorer",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Rafayel: Your Fragrance",
+    "name": "Rafayel: Your Fragrance",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Your Fragrance",
+    "rarity": "5",
+    "stellactrumType": "Violet",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Radiant Galaxy",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Radiant Galaxy",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Rafayel: Deep Sea Riches",
+    "name": "Rafayel: Deep Sea Riches",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Deep Sea Riches",
+    "rarity": "5",
+    "stellactrumType": "Violet",
+    "slotType": "Solar",
     "talent": "ATK",
     "releaseDate": "2024-01-18 09:00:00",
     "timeReference": "UTC+8",
@@ -8540,16 +8562,36 @@
       "Limited Wish Pool"
     ],
     "sourcePages": [
-      "Everlasting Dream"
-    ]
+      "Xspace Echo"
+    ],
+    "memoryPair": "AB"
   },
   {
-    "page": "Xavier: Precious Bonfire",
-    "name": "Xavier: Precious Bonfire",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Precious Bonfire",
+    "page": "Rafayel: Deep Sea Promise",
+    "name": "Rafayel: Deep Sea Promise",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Deep Sea Promise",
     "rarity": "5",
-    "stellactrumType": "Ruby",
+    "stellactrumType": "Violet",
+    "slotType": "Solar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Xspace Echo"
+    ],
+    "memoryPair": "AB"
+  },
+  {
+    "page": "Rafayel: Blossoms",
+    "name": "Rafayel: Blossoms",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Blossoms",
+    "rarity": "5",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2024-01-18 09:00:00",
@@ -8566,74 +8608,14 @@
     ]
   },
   {
-    "page": "Xavier: Lightseeking Shadowrend",
-    "name": "Xavier: Lightseeking Shadowrend",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Lightseeking Shadowrend",
+    "page": "Rafayel: Before Sunrise",
+    "name": "Rafayel: Before Sunrise",
+    "featuredCharacter": "Rafayel",
+    "icon": "Rafayel Before Sunrise",
     "rarity": "5",
-    "stellactrumType": "Emerald",
-    "slotType": "Solar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Xspace Echo"
-    ],
-    "memoryPair": "LT"
-  },
-  {
-    "page": "Xavier: Lightseeking Obsession",
-    "name": "Xavier: Lightseeking Obsession",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Lightseeking Obsession",
-    "rarity": "5",
-    "stellactrumType": "Emerald",
-    "slotType": "Solar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Xspace Echo"
-    ],
-    "memoryPair": "LT"
-  },
-  {
-    "page": "Xavier: Fragment Of Time",
-    "name": "Xavier: Fragment Of Time",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Fragment Of Time",
-    "rarity": "5",
-    "stellactrumType": "Amber",
+    "stellactrumType": "Pearl",
     "slotType": "Lunar",
     "talent": "DEF",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Radiant Galaxy",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Radiant Galaxy",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Xavier: Fluffy Trap",
-    "name": "Xavier: Fluffy Trap",
-    "featuredCharacter": "Xavier",
-    "icon": "Xavier Fluffy Trap",
-    "rarity": "5",
-    "stellactrumType": "Emerald",
-    "slotType": "Lunar",
-    "talent": "ATK",
     "releaseDate": "2024-01-18 09:00:00",
     "timeReference": "UTC+8",
     "sources": [
@@ -8752,72 +8734,12 @@
     ]
   },
   {
-    "page": "Rafayel: Your Fragrance",
-    "name": "Rafayel: Your Fragrance",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Your Fragrance",
+    "page": "Xavier: Precious Bonfire",
+    "name": "Xavier: Precious Bonfire",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Precious Bonfire",
     "rarity": "5",
-    "stellactrumType": "Violet",
-    "slotType": "Lunar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Permanent Wish Pool",
-      "Radiant Galaxy",
-      "Wishing Well"
-    ],
-    "sourcePages": [
-      "Xspace Echo",
-      "Radiant Galaxy",
-      "Wishing Well"
-    ]
-  },
-  {
-    "page": "Rafayel: Deep Sea Riches",
-    "name": "Rafayel: Deep Sea Riches",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Deep Sea Riches",
-    "rarity": "5",
-    "stellactrumType": "Violet",
-    "slotType": "Solar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Xspace Echo"
-    ],
-    "memoryPair": "AB"
-  },
-  {
-    "page": "Rafayel: Deep Sea Promise",
-    "name": "Rafayel: Deep Sea Promise",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Deep Sea Promise",
-    "rarity": "5",
-    "stellactrumType": "Violet",
-    "slotType": "Solar",
-    "talent": "ATK",
-    "releaseDate": "2024-01-18 09:00:00",
-    "timeReference": "UTC+8",
-    "sources": [
-      "Limited Wish Pool"
-    ],
-    "sourcePages": [
-      "Xspace Echo"
-    ],
-    "memoryPair": "AB"
-  },
-  {
-    "page": "Rafayel: Blossoms",
-    "name": "Rafayel: Blossoms",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Blossoms",
-    "rarity": "5",
-    "stellactrumType": "Amber",
+    "stellactrumType": "Ruby",
     "slotType": "Lunar",
     "talent": "HP",
     "releaseDate": "2024-01-18 09:00:00",
@@ -8834,12 +8756,50 @@
     ]
   },
   {
-    "page": "Rafayel: Before Sunrise",
-    "name": "Rafayel: Before Sunrise",
-    "featuredCharacter": "Rafayel",
-    "icon": "Rafayel Before Sunrise",
+    "page": "Xavier: Lightseeking Shadowrend",
+    "name": "Xavier: Lightseeking Shadowrend",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Lightseeking Shadowrend",
     "rarity": "5",
-    "stellactrumType": "Pearl",
+    "stellactrumType": "Emerald",
+    "slotType": "Solar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Xspace Echo"
+    ],
+    "memoryPair": "LT"
+  },
+  {
+    "page": "Xavier: Lightseeking Obsession",
+    "name": "Xavier: Lightseeking Obsession",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Lightseeking Obsession",
+    "rarity": "5",
+    "stellactrumType": "Emerald",
+    "slotType": "Solar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Xspace Echo"
+    ],
+    "memoryPair": "LT"
+  },
+  {
+    "page": "Xavier: Fragment Of Time",
+    "name": "Xavier: Fragment Of Time",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Fragment Of Time",
+    "rarity": "5",
+    "stellactrumType": "Amber",
     "slotType": "Lunar",
     "talent": "DEF",
     "releaseDate": "2024-01-18 09:00:00",
@@ -8853,6 +8813,46 @@
       "Xspace Echo",
       "Radiant Galaxy",
       "Wishing Well"
+    ]
+  },
+  {
+    "page": "Xavier: Fluffy Trap",
+    "name": "Xavier: Fluffy Trap",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Fluffy Trap",
+    "rarity": "5",
+    "stellactrumType": "Emerald",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Permanent Wish Pool",
+      "Radiant Galaxy",
+      "Wishing Well"
+    ],
+    "sourcePages": [
+      "Xspace Echo",
+      "Radiant Galaxy",
+      "Wishing Well"
+    ]
+  },
+  {
+    "page": "Xavier: Heartstring Symphony",
+    "name": "Xavier: Heartstring Symphony",
+    "featuredCharacter": "Xavier",
+    "icon": "Xavier Heartstring Symphony",
+    "rarity": "5",
+    "stellactrumType": "Amber",
+    "slotType": "Lunar",
+    "talent": "ATK",
+    "releaseDate": "2024-01-18 09:00:00",
+    "timeReference": "UTC+8",
+    "sources": [
+      "Limited Wish Pool"
+    ],
+    "sourcePages": [
+      "Everlasting Dream"
     ]
   }
 ]

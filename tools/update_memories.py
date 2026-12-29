@@ -24,7 +24,7 @@ STELLACTRUM = {"Amber", "Emerald", "Pearl", "Ruby", "Sapphire", "Violet"}
 POSITIONS = {"Lunar", "Solar"}
 RARITIES = {"3", "4", "5"}
 RARITY_ORDER = {"3": 0, "4": 1, "5": 2}
-CHARACTER_ORDER = {"Xavier": 0, "Zayne": 1, "Rafayel": 2, "Sylus": 3, "Caleb": 4}
+CHARACTER_ORDER = {"Caleb": 0, "Sylus": 1, "Rafayel": 2, "Zayne": 3, "Xavier": 4}
 # Source pages that are permanent pools or acquisition labels, not events.
 GENERIC_SOURCE_PAGES = {
     "Xspace Echo", "Galaxy Explorer", "Silver Galaxy", "Wishing Well",
