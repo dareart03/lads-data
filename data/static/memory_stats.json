@@ -2868,5 +2868,54 @@
   "baseDef": "60",
   "baseCritRate": "2.6",
   "baseCritDamage": "0" 
+  },
+  "Zayne: Snow-Kissed": {
+  "baseHp": "1608",
+  "baseAtk": "80",
+  "baseDef": "44",
+  "baseCritRate": "1.7",
+  "baseCritDamage": "0" 
+  },
+  "Sylus: Slow Thaw": {
+  "baseHp": "1608",
+  "baseAtk": "88",
+  "baseDef": "40",
+  "baseCritRate": "1.7",
+  "baseCritDamage": "0" 
+  },
+  "Xavier: Unquiet Throne": {
+  "baseHp": "1608",
+  "baseAtk": "80",
+  "baseDef": "44",
+  "baseCritRate": "1.7",
+  "baseCritDamage": "0" 
+  },
+  "Zayne: Foretold Arrival": {
+  "baseHp": "1768",
+  "baseAtk": "80",
+  "baseDef": "40",
+  "baseCritRate": "1.7",
+  "baseCritDamage": "0" 
+  },
+  "Rafayel: Burning Embrace": {
+  "baseHp": "1608",
+  "baseAtk": "88",
+  "baseDef": "40",
+  "baseCritRate": "1.7",
+  "baseCritDamage": "0" 
+  },
+  "Sylus: Crimson Captives": {
+  "baseHp": "1608",
+  "baseAtk": "88",
+  "baseDef": "40",
+  "baseCritRate": "1.7",
+  "baseCritDamage": "0" 
+  },
+  "Caleb: Fevered Dreams": {
+  "baseHp": "1768",
+  "baseAtk": "80",
+  "baseDef": "40",
+  "baseCritRate": "1.7",
+  "baseCritDamage": "0" 
   }
 }

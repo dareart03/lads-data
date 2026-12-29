@@ -23,6 +23,14 @@ OUTPUT_FILE = REPO_ROOT / "data" / "generated" / "memories.json"
 STELLACTRUM = {"Amber", "Emerald", "Pearl", "Ruby", "Sapphire", "Violet"}
 POSITIONS = {"Lunar", "Solar"}
 RARITIES = {"3", "4", "5"}
+RARITY_ORDER = {"3": 0, "4": 1, "5": 2}
+CHARACTER_ORDER = {"Xavier": 0, "Zayne": 1, "Rafayel": 2, "Sylus": 3, "Caleb": 4}
+# Source pages that are permanent pools or acquisition labels, not events.
+GENERIC_SOURCE_PAGES = {
+    "Xspace Echo", "Galaxy Explorer", "Silver Galaxy", "Wishing Well",
+    "Wish Pools", "Radiant Galaxy", "Purchase in", "Obtain from",
+    "Complete", "Complete Event Tasks in",
+}
 BUFFS = {"ATK", "DEF", "HP"}
 
 # Translated names: wiki column -> language tag
@@ -101,14 +109,42 @@ def check(entry, characters):
     return problems
 
 
-def sort_key(entry):
-    # newest first, then higher rarity, then character and name
-    return (
-        entry.get("releaseDate") or "",
-        entry.get("rarity") or "",
-        entry.get("featuredCharacter") or "",
-        entry.get("name") or "",
-    )
+def event_group(entry):
+    """The event/banner a card comes from, taken from its source pages."""
+    for page in entry.get("sourcePages") or []:
+        if page not in GENERIC_SOURCE_PAGES:
+            return page
+    return ""
+
+
+def sort_memories(entries):
+    """Newest date first; within one day: rarity 3 -> 4 -> 5, cards of the
+    same event next to each other, then characters in CHARACTER_ORDER,
+    then name. Unknown rarities/characters go after the known ones."""
+    first_character = {}
+    for entry in entries:
+        group = (entry.get("releaseDate") or "", entry.get("rarity") or "",
+                 event_group(entry))
+        rank = CHARACTER_ORDER.get(entry.get("featuredCharacter") or "",
+                                   len(CHARACTER_ORDER))
+        if group not in first_character or rank < first_character[group]:
+            first_character[group] = rank
+
+    def key(entry):
+        date = entry.get("releaseDate") or ""
+        rarity = entry.get("rarity") or ""
+        group = event_group(entry)
+        return (
+            date,
+            -RARITY_ORDER.get(rarity, len(RARITY_ORDER)),
+            -first_character[(date, rarity, group)],
+            group,
+            -CHARACTER_ORDER.get(entry.get("featuredCharacter") or "",
+                                 len(CHARACTER_ORDER)),
+            entry.get("name") or "",
+        )
+
+    return sorted(entries, key=key, reverse=True)
 
 
 def main():
@@ -128,7 +164,7 @@ def main():
         seen[entry["name"]] = entry["page"]
         entries.append(entry)
 
-    entries.sort(key=sort_key, reverse=True)
+    entries = sort_memories(entries)
     previous = load_json(OUTPUT_FILE, default=[]) or []
     added, vanished = name_changes(previous, entries, "name")
     report_changes(added, vanished, "memories")

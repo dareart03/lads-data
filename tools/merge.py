@@ -22,7 +22,7 @@ Usage:
 import hashlib
 import sys
 
-from update_memories import sort_key
+from update_memories import sort_memories
 from common import REPO_ROOT, load_json, save_json
 
 GENERATED = REPO_ROOT / "data" / "generated"
@@ -161,7 +161,7 @@ def merge_memories(report):
         base = (entry.get("icon") or "").replace(" ", "_")
         entry["iconArt"] = f"{base}_icon.webp" if base else None
         entry["portraitArt"] = f"{base}_portrait.webp" if base else None
-    return sorted(by_name.values(), key=sort_key, reverse=True)
+    return sort_memories(by_name.values())
 
 
 # ----------------------------------------------------------------- banners
